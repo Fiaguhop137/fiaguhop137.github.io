@@ -6,8 +6,6 @@ echo -e "[code]\nname=Visual Studio Code\nbaseurl=https://packages.microsoft.com
 sudo dnf check-update || :
 sudo dnf install -y https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm https://mirrors.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$(rpm -E %fedora).noarch.rpm --allowerasing
 sudo dnf install -y git gcc gcc-c++ make cmake python3 python3-pip curl wget htop fastfetch pv firefox tar 7zip yt-dlp nodejs npm gnome-menus jq mpv ccache clang alacritty flite sl code python3-tkinter google-noto-color-emoji-fonts dotnet-sdk-10.0 fortune-mod cowsay aalib cmatrix nyancat ydotool librsvg2 librsvg2-tools thunderbird libheif-freeworld ImageMagick-heic python3.15-devel --allowerasing
-mkdir -p /home/firebot/.config/alacritty
-cp /home/firebot/Downloads/alacritty.toml /home/firebot/.config/alacritty/alacritty.toml
 echo please log in and set up firefox
 firefox
 read -p "press enter to continue"
@@ -27,6 +25,8 @@ proton-drive auth login
 read -p "press enter to continue"
 proton-drive filesystem download -f replace -d replace /my-files/Backups /home/firebot/Downloads/
 tar -xJf /home/firebot/Downloads/Backups/Downloads.tar.xz -C /home/firebot/
+mkdir -p /home/firebot/.config/alacritty
+cp /home/firebot/Downloads/alacritty.toml /home/firebot/.config/alacritty/alacritty.toml
 curl -fsSL https://ollama.com/install.sh | sh
 flatpak install flathub org.prismlauncher.PrismLauncher -y
 flatpak run org.prismlauncher.PrismLauncher
