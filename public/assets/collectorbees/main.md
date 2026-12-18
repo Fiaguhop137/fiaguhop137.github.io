@@ -8,7 +8,7 @@ Dew climbed up to his hex, only slipping once. He lay in his hex, staring at the
 
 *What job do I want? What job will I get? Fighters defend the entire Hive, Helpers hold it together, and Gardeners feed it. Each one has so much more responsibility behind it than I’m ready for.* He thought about the first-class ranks. *Will I ever become more than a second-class? Will I even reach it? What if I get stuck in third class forever, doomed to a life of misery and menial work? Best not to think of that now.* 
 
-What even were the options? Dew tried to remember. For Fighters, there are Warriors, Spies, and… Defenestrators? No—Defenders. Warriors sounds fun. Maybe I’ll try for that. What even were the others? Obviously, for Helpers there are Healers, but I can’t remember any others. Scraping sounded from nearby, and Dew noticed a bee with two silver stripes patching up the wall of the hex across from him. That’s right! Repairers and Guides! Then for Gardeners there are… Pollinators, Collectors, and- 
+*What even were the options?* Dew tried to remember. *For Fighters, there are Warriors, Spies, and… Defenestrators? No; Defenders. Warriors sounds fun. Maybe I’ll try for that. What even were the others? Obviously, for Helpers there are Healers, but I can’t remember any others.* Scraping sounded from nearby, and Dew noticed a bee with two silver stripes patching up the wall of the hex across from him. *That’s right! Repairers and Guides! Then for Gardeners there are… Pollinators, Collectors, and-*
 
 His thought process cut off abruply before he could finish that thought. Huh. Wasn’t there another Gardener one? I guess not. 
 
