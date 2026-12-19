@@ -614,7 +614,7 @@ Minder paused for a moment, as if thinking.
 
 “Um, no?” AmberHoney buzzed, “What did you even just say?” 
 
-“You can't just put random sounds after a word.” PollenStem buzzed, “Was that even Buzzish?” 
+“You can't just put random sounds after a word.” PollenStem buzzed. 
 
 "I-whatever." DewDrop buzzed, embarrassed. 
 
@@ -662,7 +662,7 @@ AmberHoney buzzed petulantly, “Hey! My name-”
 
 “Oh. Okay. So I'll be going to the Helper area of the Hive Center or something?” AmberHoney asked, roughly gesturing at around two-thirds of the Hive. 
 
-***Um... correct,*** Minder buzzed. ***DewDrop, you're going to the E3 Comb. It's directly above your hex.*** 
+***Um... sure,*** Minder buzzed. ***DewDrop, you're going to the E3 Comb. It's directly above your hex.*** 
 
 “Oh, that's convenient. Wait; isn't it on S5, where I went for tryouts?” DewDrop asked, hesitating. 
 
@@ -682,17 +682,17 @@ E3 was like any other Comb. Fighter bees were training on top. A good amount, ma
 
 “Oh,” DewDrop buzzed, landing on the top. 
 
-***Good luck DewDrop!*** Minder said, showing an oddly high amount of emotion. 
+***Good luck DewNap!*** Minder buzzed jovially. 
 
-“Hello! DewDrop, right?” SilverWing buzzed. “Nice to see you again! This is where I go when I don't train with RosePetal.” 
+“Hello! DewDrop, right?” SilverWing buzzed. “Nice to see you again! This is where I go when I don't train with ThornPetal.” 
 
-The other bees following SilverWing's exercise had stopped. One of them was mimicking SilverWing's actions, until they realised it wasn't part of the exercise. DewDrop giggled, then walked over to the group. SilverWing started again, and while DewDrop tripped over the quick motion at first, he quickly got the hang of it. 
+The other bees following SilverWing's exercise had stopped. One of them was mimicking SilverWing's actions, until she realized it wasn't part of the exercise. DewDrop giggled, then walked over to the group. SilverWing started again, and while DewDrop tripped over the quick motion at first, he quickly got the hang of it. 
 
 SilverWing added a new motion to the pattern, and DewDrop tried it, failed terribly, and somehow ended up facedown in the wax. The bee next to him helped him up, and showed him the motion again, but slower. DewDrop repeated it, and fell on his face again. The bee laughed, and helped him up again, “I'm MoonShine.” 
 
-“Thank you, MoonShine,” DewDrop buzzed. MoonShine helped him move through the motion, guiding his arm around. DewDrop did it again a few times on his own, then went to rejoin the bees. The pattern had gotten far more complex while he left, but SilverWing noticed he came back and quickly adjusted back to the simpler movement. 
+“Thank you, MoonShine,” DewDrop buzzed. MoonShine guided his arm through the motion. DewDrop did it again a few times on his own, then went to rejoin the bees. The pattern had gotten far more complex while he left, but SilverWing noticed he came back and quickly adjusted back to the simpler movement. 
 
-SilverWing slowly added more movements and complexity to the exercise, until DewDrop was doing a long pattern of moves. He continued to do it until everything was sore, and when he flew back to his hex, he just collapsed on the  floor. 
+SilverWing slowly added more movements and complexity to the exercise, until DewDrop was doing a long pattern of moves. He continued to do it until his whole body was sore, and when he flew back to his hex, he just collapsed on the floor. 
 
 “Tough day?” AmberHoney asked. 
 
@@ -704,17 +704,17 @@ SilverWing slowly added more movements and complexity to the exercise, until Dew
 
 “Well,” PollenStem buzzed. “First, 
 
-Chapter 
+## Chapter 
 
-I left for the W7, which I'm sure you heard from Minder. I don't know why, maybe it was like an initiation or something. 
+"I left for the W7, which I'm sure you heard from Minder. I don't know why, maybe it was like an initiation or something. 
 
 Landing on W7, there was a bee with 3 gold strips, a Minder. I've never seen one in real life before! She told me her name was AzureWind. She brought me inside. The W7 Comb wasn't really a Comb after all. It was more like the Hive Center, but smaller and hidden inside the Comb. There were piles of honey everywhere, and every single bee there was a Minder. AzureWind brought me over to something that looked like a big, incomplete hex. 
 
-'First, I need to teach you Telepathy. Use that Honey to Tabil me,' AzureWind told me. 'And set down your defenses.' 
+Then AzureWind was all like 'First, I need to teach you Telepathy. Use that Honey to Tabil me, and set down your defenses.' 
 
 'Defenses?' I asked. 'What do you mean?' 
 
-'It's sort of like a mental barrier some Tabilists can set up to stop Tabilists from Tabiling them,' AzureWind buzzed, 'That's why I'm talking to you right now in Buzzish instead of Tabiling.' 
+'It's sort of like a mental barrier some Tabilists can set up to stop other Tabilists from Tabiling them,' AzureWind explained to me, 'That's why I'm talking to you right now out loud instead of Tabiling.' 
 
 '...that was a lot of big wordy words that I don't know,' I buzzed.” 
 
@@ -722,23 +722,23 @@ Landing on W7, there was a bee with 3 gold strips, a Minder. I've never seen one
 
 “Do you want to hear what happened or not?” PollenStem buzzed grumpily. 
 
-“Sorry, yes” 
+“Sorry!” DewDrop apologized. "I'm sorry." 
 
 “So anyway, it turns out that I have some kind of block in my head that stops Minder from reaching me. 
 
-'How do I turn it off?' I asked. 
+'How do I turn it off?' I asked AzureWind. 
 
-'Close your eyes. Visualise your mind as you, and a fence surrounding you, then knock down the fence.' AzureWind instructed. 
+'Close your eyes. Visualize your mind as you, and a fence surrounding you, then knock down the fence.' AzureWind instructed. 
 
 'Um, I think it's down now?' I buzzed, unsure. 
 
-AzureWind grabbed a handful of honey, and it flashed lime. Her stripes lit up lime as well, and then I heard her in my head. 
+AzureWind grabbed a handful of honey, and it flashed like a bright lime color. Her stripes lit up lime as well, and then I heard her in my head. 
 
-There. Much better, AzureWind Tabiled. 
+***There. Much better,*** AzureWind Tabiled. 
 
-Woah. That's so weird, having a voice in my head, I Tabiled to AzureWind after grabbing another bunch. 
+***Woah. That's so weird, having a voice in my head,*** I Tabiled to AzureWind after grabbing another bunch. 
 
-And now you can be Tabiled to, you won't need this anymore, AzureWind Tabiled, pulling off that weird lime strip they put on me, along with one near my head I didn't know even existed.” 
+***And now you can be Tabiled to, you won't need this anymore,*** AzureWind Tabiled, pulling off that weird lime strip they put on me, along with one near my head I didn't know even existed.” 
 
 That last sentence erased itself from DewDrop's mind. 
 
@@ -746,9 +746,9 @@ That last sentence erased itself from DewDrop's mind.
 
 “I said, pulling off that weird lime strip they put on me, along with one near my head I didn't know even existed.” PollenStem repeated, but it was again taken from DewDrop's mind. 
 
-“...what?” DewDrop asked, “I'm sorry, it's like I'm hearing you, but then forgetting immediately.” 
+“...what?” DewDrop asked, “I'm sorry, it's like I'm hearing you, but then like forgetting immediately or something.” 
 
-***Oh, sorry,*** Minder Tabiled. ***That's my bad. Here, you should be able to remember information about it now.*** 
+***Oh, sorry,*** Minder interrupted. ***That's my bad. Here, you should be able to remember information about it now.*** 
 
 “Oh. Um, I guess Minder did something. That's not creepy at all,” AmberHoney buzzed. 
 
@@ -768,15 +768,15 @@ That last sentence erased itself from DewDrop's mind.
 
 'Well that's rude,' AzureWind buzzed. 'Anyway, I need to show you Telekinesis and Teleportation.' 
 
-'Um,' I buzzed, unsure, 'Okay?' 
+'Well it's rude to go snooping in other people's minds without their permission,' I argued. 'Wait whats Telekinesis and Teleportation?' 
 
 'Normally, I would spend a while getting you started, but seeing how quickly you picked up Telepathy, I'm going to just let you try it first.' 
 
-*So with that, I absorbed some honey and thought about falling through the ground into the ground in the next hex over really hard, and then... nothing happened. Then I thought about AzureWind falling through the ground and coming out from the ceiling really extra super hard, and then... something happened! She moved a whole step! (It was totally my doing and not her)* 
+So with that, I absorbed some honey and thought about falling through the ground into the ground in the next hex over really hard, and then... nothing happened. Then I thought about AzureWind falling through the ground and coming out from the ceiling really extra super hard, and then... something happened! She moved a whole step! (It was totally my doing and not her) 
 
 'You can start anytime,' AzureWind buzzed. 
 
-*So then after thinking really super extra hard about being able to walk through wax like a portal, I could! I learned how to teleport instantly because I'm the bestest Tabilist in the world.”* 
+So then after thinking really super extra hard about being able to walk through wax like a portal, I just could! I learned how to teleport instantly because I'm the bestest Tabilist in the world.”
 
 “Suuuuuuuuuure,” AmberHoney interrupted. 
 
@@ -784,11 +784,17 @@ That last sentence erased itself from DewDrop's mind.
 
 “Yup,” AmberHoney buzzed. 
 
-***Watch this, PollenStem Tabiled, walking through the north wall of AmberHoney's hex to the south.*** 
+***Watch this,*** PollenStem Tabiled, walking through the north wall and out through the south wall. 
 
 “Okay. Sorry for doubting you,” AmberHoney buzzed. 
 
-“I, for one, never doubted you,” DewDrop buzzed, “Now tell us the rest of the story.” *I totally doubted her. HEY! I CAN HEAR YOUR THOUGHTS!* 
+“I, for one, never doubted you,” DewDrop buzzed, “Now tell us the rest of the story.” 
+
+*I totally doubted her.* 
+
+***HEY! I CAN HEAR YOUR THOUGHTS!*** PollenStem Tabiled
+
+*Okay well get out of my head thats so creepy* 
 
 “Okay, well, after showing off my amazing Teleporting skills, AzureWind was all like, 'Waow you're the bestest Tabilist I've ever seen in the entire world and we should crown you queen right here because that's just how good you are!' This totally happened and wasn't even slightly exaggerated.” PollenStem buzzed. 
 
@@ -796,7 +802,7 @@ AmberHoney snorted.
 
 PollenStem stuck out her tongue at AmberHoney, “ANYWAYS, I then proceeded to show off my AWESOME Telekinesis skills, which I was of course a NATURAL at.” 
 
-***Suuure,*** Minder Tabiled. ***She spent 3 hours trying to make a wax ball move, which for the record even the average untrained bee with medium natural talent could do.*** 
+***Suuure,*** Minder Tabiled. ***She spent 3 hours trying to make a wax ball move.*** 
 
 *Shhh,* PollenStem Tabiled back. 
 
@@ -804,23 +810,9 @@ PollenStem stuck out her tongue at AmberHoney, “ANYWAYS, I then proceeded to s
 
 “Bleh,” DewDrop buzzed before Minder forced him to sleep. 
 
-## Half a Chapter
-
-“Good morn...?” DewDrop trailed off, because he clearly wasn't in the Hive anymore. 
-
-“It's actually midnight,” PollenStem buzzed, “I figured out how to enter your dreams.” 
-
-“This doesn't look like sleeping,” a bee with lime and gray stripes and 3 golden strips with Minder's voice buzzed. 
-
-“Wait, is that what you look like in real life?” DewDrop asked. 
-
-“...you saw nothing,” Minder turned invisible. “Goodnight.” 
-
-The dream ended with PollenStem saying something DewDrop didn't catch. 
-
 ## Chapter
 
-“Good morning,” DewDrop buzzed, for real this time. After doing a quick lap around the Comb, he flew up to the top of E3. SilverWing wasn't there today, but another bee called ThristleSpoke was gathering bees to race. 
+“Good morning,” DewDrop buzzed. *Why do I feel such deva ju? Is it deva ju or like what* ***It's deja vu*** *Oh okay thanks PollenStem. WAIT, POLLENSTEM?!?* ***Hai~*** After doing a quick lap around the Comb, he flew up to the top of E3. SilverWing wasn't there today, but another bee called ThristleSpoke was gathering bees to race. 
 
 “What do we get if we win?” one bee asked. 
 
@@ -848,29 +840,39 @@ The East Wing was like a smaller Hive Center, without as many bees flying around
 
 ***Get used to it,*** Minder responded. The Hiver handed DewDrop a small helping of honey, and DewDrop flew back to his hex to eat it with AmberHoney and PollenStem. When he reached the hive, AmberHoney was already there, but PollenStem was running late. 
 
-*Hello!* PollenStem's voice appeared in DewDrop's mind, similar to what Minder did. 
+***Hello!*** PollenStem's voice appeared in DewDrop's mind again, similar to what Minder did. 
 
-## Chapter
+*Hi,* DewDrop thought, *Can you hear me like this?* 
 
-*Hi, DewDrop thought, Can you hear me like this?* 
+***Yes,*** PollenStem Tabiled. 
 
-*Yes, PollenStem Tabiled.* 
+***Hallo,*** AmberHoney thought as DewDrop landed. He started, not expecting to be able to hear her as well. 
 
-*Hallo, AmberHoney thought as DewDrop landed.* He started, not expecting to be able to hear her as well. 
-
-*Oh. Yeah, AzureWind taught me how to connect multiple minds, PollenStem Tabiled.* 
+***Oh. Yeah, AzureWind taught me how to connect multiple minds,*** PollenStem Tabiled. 
 
 *Where are you?* AmberHoney asked. 
 
-*S7, PollenStem Tabiled. AzureWind is having me practice long distance Telepathy. She says I'm really good and that I have a lot of innate Tabilist skill, whatever that means.* 
+***S7,*** PollenStem Tabiled. ***AzureWind is having me practice long distance Telepathy. She says I'm really good and that I have a lot of innate Tabilist skill, whatever that means.*** 
 
 *When will you be back?* DewDrop asked. 
 
-*Probably tonight, PollenStem predicted, But I'm not sure. AzureWind seems interested in my dream walking power, apparently thats a Telepathy skill that usually needs specific training to do effectively.* 
+***Probably tonight,*** PollenStem predicted, ***But I'm not sure. AzureWind seems interested in my dream walking power, apparently thats a Telepathy skill that usually needs specific training to do effectively.*** 
 
-Oh. Tha- 
+*Wait what dream walking power?* DewDrop asked.
 
-*Sorry, PollenStem interrupted AmberHoney, I have to go. Cya later!* 
+***Oh. I guess Minder really did take your memories,*** PollenStem Tabiled.
+
+***Okay so like you were all 'Good morn...?' and then you trailed off.*** 
+
+***'It's actually midnight,' I said, 'I figured out how to enter your dreams.'*** 
+
+***Then LeafShine went all 'This doesn't look like sleeping,' and she was like lime and gray stripes with 3 golden strips(just like I'll have soon!).*** 
+
+***'Wait, is that what you look like in real life?' You asked.*** 
+
+***'...you saw nothing,' I think LeafShine wasn't supposed to let us see her. 'Goodnight. Also I'm taking your memories of this.'*** 
+
+***Sorry,*** PollenStem stopped her story abruptly, ***I have to go. Cya later!*** 
 
 *Wai- DewDrop thought,* but PollenStem was already gone. 
 
@@ -906,7 +908,7 @@ So, there are a few levels. The Hatchlings are young ones who don't do anything.
 
 there are teams of 2-5 bees, who live together, train together, and do everything together until they get jobs. those are called pods, and they stick together for everything. 
 
-now, the Hivers are bees generally in charge, nominated by the minders.  if the queen clears them, they become a Hiver. Hive-minders are minders nominated by Hivers, and once cleared by the queen are the ultimate authority, second to only the queen 
+now, the Hivers are bees generally in charge, nominated by the minders. if the queen clears them, they become a Hiver. Hive-minders are minders nominated by Hivers, and once cleared by the queen are the ultimate authority, second to only the queen 
 
 ### Chapter for the future cuz im skipping ahead cuz im bored of writing the early chapters(grammar n stuf doesnt matter here)
 
