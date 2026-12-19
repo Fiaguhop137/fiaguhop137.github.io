@@ -54,7 +54,7 @@ Amber's eyes widened just as DewDrop felt Minder leave his mind.
 
 “I don't know,” Pollen buzzed, “Wasn't there supposed to be someone talking to us in our heads?” 
 
-“Yeah,” DewDrop buzzed, “Our Minder” 
+“Yeah,” DewDrop buzzed, “Our Minder.” 
 
 “Huh,” Pollen buzzed, “Maybe they missed me?” 
 
