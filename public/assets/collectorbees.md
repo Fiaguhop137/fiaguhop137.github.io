@@ -19,7 +19,7 @@ His thoughts wandered to the other Hives. *Honey bees with their endless honey a
 He sighed and rolled over. Better to think about his pod: Amber and Pollen. His two best friends for life. *Wonder what they're thinking about.* Sleep soon caught up with him as he contemplated what lay in store for him in the morning. 
 
 ## Chapter 1 
-Dew opened his eyes. He wriggled his way out of his hex and plopped to the soft, waxy floor. *The sooner I get my wings dried, the better.* Hatchlings always woke up with a thin coat of wet wax plastered over their wings, heavy enough to keep them grounded like clumsy beetles until it finally dried and loosened enough for a proper takeoff. Pollen landed beside Dew. Amber landed on Pollen. 
+Dew opened his eyes. He wriggled his way out of his hex and plopped to the soft, waxy floor. *The sooner I get my wings dried, the better.* 
 
 "Oof!" Pollen buzzed. "Get off me, you great lump!" 
 
@@ -503,7 +503,7 @@ DewDrop flew to the Hive center, buzzing with anticipation. He was already sure 
 
 "BloomFeather is waiting for you," The Hiver buzzed, pointing to an opening DewDrop had never noticed before. 
 
-"Hi, I'd like to do a helper application please," AmberHoney told the Hiver as DewDrop left, already eyeing the steady stream of bees coming in and out of the side tunnels. "If this is the busiest desk in the Hive, you've probably got a sorting backlog—I can help clear the simple check-ins while I wait." 
+"Hi, I'd like to do a helper application please," AmberHoney told the Hiver as DewDrop left. 
 
 ***Good luck DewDrop!*** PollenStem whispered. 
 
@@ -640,7 +640,7 @@ DewDrop walked over to the walls, examining them. They looked normal, just wax a
 
 "Maybe Minder left it," DewDrop buzzed. "To help you discover your powers?" 
 
-"Or maybe the Queen left it," AmberHoney buzzed, tapping the rim of the wall with one claw. "Think about it—if nobody else grabbed the Queen's old hex on E3, either bees are superstitious about moving in here, or someone made sure the honey stayed put until the right bee walked in." 
+"Or maybe the Queen left it," AmberHoney buzzed, tapping the rim of the wall with one claw. "Think about it. They clearly know how much power you have. Maybe she intended for you to find this." 
 
 ## Chapter 8 
 "Good morning," PollenStem buzzed, waking up DewDrop. 
@@ -657,7 +657,7 @@ AmberHoney buzzed petulantly, "Hey! My name-"
 
 ***Now that you're done arguing,*** Minder buzzed. ***You each have different jobs, so you'll be going to different places.*** 
 
-"Oh. Okay. So I'll be going to the Helper area of the Hive Center or something?" AmberHoney asked, roughly gesturing at around two-thirds of the Hive. "Makes sense—stick me where everything connects, and I won't even have to burn my bad wing flying laps." 
+"Oh. Okay. So I'll be going to the Helper area of the Hive Center or something?" AmberHoney asked, roughly gesturing at around two-thirds of the Hive. 
 
 ***Um... sure,*** Minder buzzed. ***DewDrop, you're going to the E3 Comb. It's directly above your hex.*** 
 
