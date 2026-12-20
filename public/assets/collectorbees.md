@@ -982,3 +982,11 @@ bumble is already seen
 honey is kinda they ended up at honey hive and will get to meet the queen(s) and also honey bees dont have strips or kick ppl out. and everyone in honey is a trained tabilist
 
 wasp is where they launch their attack on wasp hive with their friend 73
+
+main antagonists for each book:
+
+Queen Beelzebub
+
+DewDrop's adhd
+
+4
