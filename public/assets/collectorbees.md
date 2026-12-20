@@ -379,7 +379,7 @@ A gardener came over, picked up the good pollen and left. Another grabbed the ba
 
 PollenStem led the way to their hexes, and they snuggled in to sleep. 
 
-BloomFeather 
+### Chapter Four 
 "Good Morning," DewDrop yawned, rubbing sleep out of his eyes. 
 
 "Mmmph," AmberHoney buzzed and flipped over in her hex. 
