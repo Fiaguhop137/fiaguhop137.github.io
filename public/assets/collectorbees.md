@@ -363,6 +363,8 @@ CheeryCherryCheer flew off towards a flower patch that looked a little more dead
 
 "AmberHoney," CheeryCherryCheer answered. "You wanna help me lift the branch? DewDrop and PollenStem can pick up the pollen by themselves." 
 
+***That was so considerate of CherryCheeryCheer! AmberHoney obviously couldn't fly back and forth as quickly as me or DewDrop, so she let her help with the task that demands less flight.*** DewDrop thought he thought. 
+
 "Okay!" AmberHoney exclaimed. CheeryCherryCheer had a perky aura about her that made it impossible to be even slightly miffed. 
 
 *Those two are made for each other,* DewDrop thought as he followed PollenStem as she dove toward the ground. DewDrop could hear CheeryCherryCheer and AmberHoney struggling to drag the branch away. They each grabbed as much pollen as they could and deposited it in a pile. 
