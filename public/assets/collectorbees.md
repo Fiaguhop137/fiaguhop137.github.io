@@ -1,6 +1,6 @@
 # Collector Bees 
 
-![Insert cover Image or smth](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsZkrHk1Vbw_PhgRDbdulktKwDNIDv4XOarowyCPwL8w&s=10) 
+![temporary cover image or smth](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsZkrHk1Vbw_PhgRDbdulktKwDNIDv4XOarowyCPwL8w&s=10) 
 
 ## Book One: Bumble
 
@@ -16,7 +16,7 @@ Dew climbed up to his hex, only slipping once. He lay in his hex, staring at the
 
 His thought process cut off abruptly before he could finish. ***Huh. Wasn't there another Gardener one? I guess not.*** 
 
-He'd never known much about the other Hives. *Honey Hive with their endless honey and their strange rotating queens. Wasp Hive, with their numbered names, cruel but undeniably efficient. So strange compared to Bumble Hive* ***I'd never want to live there.*** 
+He'd never known much about the other Hives. *Honey Hive with their endless honey and their strange rotating queens. Wasp Hive, with their numbered names, cruel but undeniably efficient. So strange compared to Bumble Hive.* ***I'd never want to live there.*** 
 
 He sighed and rolled over. Better to think about his pod: Amber and Pollen. His two best friends for life. *Wonder what they're thinking about.* Sleep soon caught up with him as he contemplated what lay in store for him in the morning. 
 
@@ -238,7 +238,7 @@ After a bit, with their nectar sacs full, they flew home. They followed the crow
 
 DewDrop landed first and joined the line. A Hiver monitored the workers. 
 
-"There you go," a voice answered. It was the bee DewDrop had noticed earlier, older, her silver strips scratched and dull. 
+"There you go," a yellow and gray bee buzzed. It was the bee DewDrop had noticed earlier, older, her silver strips scratched and dull. 
 
 "That's not enough," the Hiver growled. "This is your third offense. You must now face the consequences for disobedience," The Hiver used her forelegs to scratch off the silver on the third strip. All the strips were black now, scratched and ruined, "IvyBurr, you are banished from the Hive indefinitely." 
 
@@ -256,7 +256,7 @@ She finished quickly, then PollenStem stepped up. The Hiver frowned, but she got
 
 "She just got kicked out! Does nobody care?" DewDrop spoke after they were safely back at the hexes. 
 
-"I didn't know that happened if you don't get enough!" AmberHoney asked anxiously. 
+"I didn't know that happened if you don't get enough!" AmberHoney buzzed anxiously. 
 
 "I bet they do this to weed out the less hard-working," PollenStem guessed. 
 
@@ -353,7 +353,7 @@ DewDrop started to talk, but AmberHoney cut him off, "Hi! My name's AmberHoney. 
 
 "Wow!" PollenStem answered. "What'd you do to get the first part?" 
 
-"A Hiver saw me being cheerful, and he thought it'd be funny," CheeryCherryCheer laughed, "But anywasy, we should get to the tryouts. Follow me!" 
+"A Hiver saw me being cheerful, and he thought it'd be funny," CheeryCherryCheer laughed, "But anyways, we should get to the tryouts. Follow me!" 
 
 CheeryCherryCheer flew off towards a flower patch that looked a little more dead than the others, "This is where you're working for today. We're learning how to salvage a damaged garden. We've left this patch untouched for you since yesterday, and we had a couple of bees fly a branch into them, too. Our first task now is to remove anything of worth from the area." 
 
@@ -531,7 +531,7 @@ In the blink of an eye, BloomFeather darted at DewDrop, and he barely dodged. "D
 
 "Well I guess I'm in the fifth," DewDrop replied, pinning her. "Do you yield?" 
 
-"I... yield," BloomFeather seemed surprised DewDrop had pinned her so quickly. *All that training over the last week paid off.* 
+"I... yield," BloomFeather seemed surprised DewDrop had pinned her so quickly. ***All that training over the last week paid off.*** 
 
 ### Chapter Six 
 
