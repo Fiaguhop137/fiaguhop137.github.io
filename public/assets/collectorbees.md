@@ -499,7 +499,7 @@ DewDrop flew to the Hive center, buzzing with anticipation. He was already sure 
 
 "DewDrop." 
 
-"Okay. I'll send someone to your hex later. Wher-. Nevermind. It seems your Minder has already set things up for you," The Hiver buzzed, suprised. 
+"Okay. I'll send someone to your hex later. Wher-. Nevermind. It seems your Minder has already set things up for you," The Hiver buzzed, surprised. 
 
 ***You're welcome.*** 
 
@@ -527,7 +527,7 @@ In the blink of an eye, BloomFeather darted at DewDrop, and he barely dodged. "D
 
 "Well I guess I'm in the fifth," DewDrop buzzed, pinning her. "Do you yield?" 
 
-"I...yield," BloomFeather seemed suprised DewDrop had pinned her so quickly. *All that training over the last week paid off.* 
+"I...yield," BloomFeather seemed surprised DewDrop had pinned her so quickly. *All that training over the last week paid off.* 
 
 ## Chapter 6 
 
@@ -683,7 +683,7 @@ E3 was like any other Comb. Fighter bees were training on top. A good amount, ma
 
 ***Good luck DewNap!*** Minder buzzed jovially. 
 
-"Hello! DewDrop, right?" SilverWing buzzed. "Nice to see you again and congragulations on passing first try! This is where I go when I don't train with ThornPetal." 
+"Hello! DewDrop, right?" SilverWing buzzed. "Nice to see you again and congratulations on passing first try! This is where I go when I don't train with ThornPetal." 
 
 The other bees following SilverWing's exercise had stopped. One of them was mimicking SilverWing's actions, until she realized it wasn't part of the exercise. DewDrop giggled, then walked over to the group. SilverWing started again, and while DewDrop tripped over the quick motion at first, he quickly got the hang of it. 
 
@@ -788,7 +788,7 @@ So then after thinking really super extra hard about being able to walk through 
 
 "I, for one, never doubted you," DewDrop buzzed. "Now tell us the rest of the story." *I totally doubted her.* 
 
-***HEY! I CAN HEAR YOUR THOUGHTS!*** PollenStem Tabiled. *Okay well get out of my head thats so creepy.* 
+***HEY! I CAN HEAR YOUR THOUGHTS!*** PollenStem Tabiled. *Okay well get out of my head that's so creepy.* 
 
 "Okay, well, after showing off my amazing Teleporting skills, AzureWind was all like, 'Waow you're the bestest Tabilist I've ever seen in the entire world and we should crown you queen right here because that's just how good you are!' This totally happened and wasn't even slightly exaggerated." PollenStem buzzed. 
 
@@ -807,9 +807,9 @@ PollenStem stuck out her tongue at AmberHoney, "ANYWAYS, I then proceeded to sho
 ## Chapter 10 
 "Good morning," DewDrop buzzed. *Why do I feel such duva je? Is it dave ju or like what.* ***It's deja vu*** *Oh okay thanks PollenStem. WAIT, POLLENSTEM?!?* ***Hai~*** After doing a quick lap around the Comb, he flew up to the top of E3. SilverWing wasn't there today, but another bee was gathering bees to race. 
 
-"Hi!" DewDrop introduced himself to the newcomer. She seemed oddly familar. 
+"Hi!" DewDrop introduced himself to the newcomer. She seemed oddly familiar. 
 
-"DewDrop! I think we already met a few days ago, during your application," BloomFeather buzzed. "Good to see you again." *So that's why she seemed familiar. Thats probably where my devu ja came from.* ***ITS DEJA VU DEWDROP.*** *MY BAD OKAY.* 
+"DewDrop! I think we already met a few days ago, during your application," BloomFeather buzzed. "Good to see you again." *So that's why she seemed familiar. That's probably where my devu ja came from.* ***ITS DEJA VU DEWDROP.*** *MY BAD OKAY.* 
 
 "What do we get if we win?" one bee asked. 
 
@@ -865,7 +865,7 @@ The East Wing was like a smaller Hive Center, without as many bees flying around
 
 ***'It's actually midnight,' I said, 'I figured out how to enter your dreams.'*** 
 
-***Then LeafShine(thats Minder's real name) went all 'This doesn't look like sleeping,' and she was like lime and gray stripes with 3 golden strips (just like I'll have soon!).*** 
+***Then LeafShine(that's Minder's real name) went all 'This doesn't look like sleeping,' and she was like lime and gray stripes with 3 golden strips (just like I'll have soon!).*** 
 
 ***'Wait, is that what you look like in real life?' You asked.*** 
 
