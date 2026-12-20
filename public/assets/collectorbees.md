@@ -111,7 +111,7 @@ He soared upwards, brushing the ceiling, and took everything in. There was just 
 
 AmberHoney inched past him as he was sightseeing, so he tucked his wings in and dove, shooting past her and gaining momentum. At the last moment, he spread them again, turning up sharply. 
 
-They burst out into open air, DewDrop ahead by a antenna. He'd never been out of the hive before. It was exhilarating. 
+They burst out into open air, DewDrop ahead by an antenna. He'd never been out of the hive before. It was exhilarating. 
 
 "Hey, not fair!" she protested, her competitive spirit flaring. DewDrop could hear the playful annoyance in her voice as he beat her by a wingbeat to the daisy. 
 
@@ -1028,3 +1028,9 @@ Queen Beelzebub
 DewDrop's adhd
 
 4
+
+credits
+
+meeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee(for chapters 1-4 and 6-10)
+
+person who has requested to stay anon(for chapter 5)
