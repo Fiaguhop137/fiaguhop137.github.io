@@ -16,7 +16,7 @@ Dew climbed up to his hex, only slipping once. He lay in his hex, staring at the
 
 His thought process cut off abruptly before he could finish. ***Huh. Wasn't there another Gardener one? I guess not.*** 
 
-He'd never known much about the other Hives. *Honey Hive with their endless honey and their strange rotating queens. Wasp Hive, with their numbered names, cruel but undeniably efficient. So strange compared Bumble Hive* 
+He'd never known much about the other Hives. *Honey Hive with their endless honey and their strange rotating queens. Wasp Hive, with their numbered names, cruel but undeniably efficient. So strange compared to Bumble Hive* ***I'd never want to live there.*** 
 
 He sighed and rolled over. Better to think about his pod: Amber and Pollen. His two best friends for life. *Wonder what they're thinking about.* Sleep soon caught up with him as he contemplated what lay in store for him in the morning. 
 
