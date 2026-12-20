@@ -18,9 +18,8 @@ His thoughts wandered to the other Hives. *Honey bees with their endless honey a
 
 He sighed and rolled over. Better to think about his pod: Amber and Pollen. His two best friends for life. *Wonder what they're thinking about.* Sleep soon caught up with him as he contemplated what lay in store for him in the morning. 
 
-## Chapter 
-
-Dew opened his eyes. He wriggled his way out of his hex and plopped to the soft, waxy floor. *The sooner I get my wings dried, the better.* Pollen landed beside Dew. Amber landed on Pollen. 
+## Chapter 1 
+Dew opened his eyes. He wriggled his way out of his hex and plopped to the soft, waxy floor. *The sooner I get my wings dried, the better.* Hatchlings always woke up with a thin coat of wet wax plastered over their wings, heavy enough to keep them grounded like clumsy beetles until it finally dried and loosened enough for a proper takeoff. Pollen landed beside Dew. Amber landed on Pollen. 
 
 "Oof!" Pollen buzzed. "Get off me, you great lump!" 
 
@@ -202,8 +201,7 @@ PollenStem inspected it, then moved the wax around a little, making it blend in 
 
 DewDrop noticed AmberHoney shuffling uncomfortably in her hex, and PollenStem's head and leg glowed faintly with lime light. 
 
-## Chapter 
-
+## Chapter 2 
 DewDrop woke up early in the morning. 
 
 ***Good morning,*** DewDrop thought, ***You and your pod will be working together.*** 
@@ -268,8 +266,7 @@ She finished quickly, then PollenStem stepped up. The Hiver frowned, but she got
 
 "I gave the Hiver all my nectar," AmberHoney buzzed. "I didn't want her to say it wasn't enough." 
 
-## Chapter 
-
+## Chapter 3 
 Back at their hexes, the three bees carefully spread their leftover nectar over DewDrop's hex. AmberHoney smoothed the top with her forelegs, making sure it would dry evenly. 
 
 "Looks good," DewDrop buzzed. "Except now my hex is covered in wet sticky stuff." 
@@ -376,8 +373,7 @@ A gardener came over, picked up the good pollen and left. Another grabbed the ba
 
 PollenStem led the way to their hexes, and they snuggled in to sleep. 
 
-## Chapter 
-
+## Chapter 4 
 "Good Morning," DewDrop yawned, rubbing sleep out of his eyes. 
 
 "Mmmph," AmberHoney replied and flipped over in her hex. 
@@ -468,8 +464,7 @@ For the next hour, they worked on the wall until it looked good as new. SunDrop 
 
 "That's it for today," SunDrop buzzed. "We'll be doing similar things for the next four tryouts, so I'll see you again soon." 
 
-## Chapter 
-
+## Chapter 5 
 The next few days were a blur. In the mornings, he'd go to a tryout. He always looked forward to the fighter ones, and was even starting to get the hang of it. There were always lots of bees there, and he'd never fought someone twice beside ThornPetal yet. 
 
 "I still don't get why you like it so much," AmberHoney complained, rubbing her arm. 
@@ -508,7 +503,7 @@ DewDrop flew to the Hive center, buzzing with anticipation. He was already sure 
 
 "BloomFeather is waiting for you," The Hiver buzzed, pointing to an opening DewDrop had never noticed before. 
 
-"Hi, I'd like to do a helper application please," AmberHoney told the Hiver as DewDrop left. 
+"Hi, I'd like to do a helper application please," AmberHoney told the Hiver as DewDrop left, already eyeing the steady stream of bees coming in and out of the side tunnels. "If this is the busiest desk in the Hive, you've probably got a sorting backlog—I can help clear the simple check-ins while I wait." 
 
 ***Good luck DewDrop!*** PollenStem whispered. 
 
@@ -532,6 +527,8 @@ In the blink of an eye, BloomFeather darted at DewDrop, and he barely dodged. "D
 
 "I...yield," BloomFeather seemed suprised DewDrop had pinned her so quickly. *All that training over the last week paid off.* 
 
+## Chapter 6 
+
 DewDrop stood up, smiling. BloomFeather led DewDrop back to the Hive Center, where PollenStem was waiting, "DewDrop passed." 
 
 DewDrop noticed PollenStem already had 2 silver strips. She hurried over to him, "That's great news!" 
@@ -548,7 +545,7 @@ DewDrop noticed PollenStem already had 2 silver strips. She hurried over to him,
 
 ***DewDrop, I am sorry for not warning you. We're not supposed to tell you about the applications until you finish at least one,*** Minder apologized. 
 
-"You guys go ahead. I'll catch up soon," AmberHoney buzzed as the Hiver dug through a pile of strips for more 2nd class ones. 
+"You guys go ahead. I'll catch up soon," AmberHoney buzzed as the Hiver dug through a pile of strips for more 2nd class ones. She flexed her clipped left wing with a wry smirk. "Turns out you don't need perfect aerodynamics to spot a filing mistake—I'm already half-running the desk anyway." 
 
 "DewDrop, why don't you find our new hexes? I'll stay here with AmberHoney." PollenStem buzzed. 
 
@@ -578,8 +575,7 @@ DewDrop went to fly back to their hexes. *Wait a second. We just passed applicat
 
 AmberHoney sighed and put her honey down too, and was about to lie down when PollenStem gasped. DewDrop was there first, where he saw PollenStem's new hex covered in honey. 
 
-## Chapter 
-
+## Chapter 7 
 "How did this get here?" DewDrop buzzed, confused. 
 
 "I don't know... but I feel..." PollenStem trailed off. "'drawn' isn't quite the right word. I guess I felt it somehow." 
@@ -644,10 +640,9 @@ DewDrop walked over to the walls, examining them. They looked normal, just wax a
 
 "Maybe Minder left it," DewDrop buzzed. "To help you discover your powers?" 
 
-"Or maybe the Queen left it," AmberHoney buzzed. 
+"Or maybe the Queen left it," AmberHoney buzzed, tapping the rim of the wall with one claw. "Think about it—if nobody else grabbed the Queen's old hex on E3, either bees are superstitious about moving in here, or someone made sure the honey stayed put until the right bee walked in." 
 
-## Chapter 
-
+## Chapter 8 
 "Good morning," PollenStem buzzed, waking up DewDrop. 
 
 "Had a good sleep, DewNap?" AmberHoney teased. 
@@ -662,7 +657,7 @@ AmberHoney buzzed petulantly, "Hey! My name-"
 
 ***Now that you're done arguing,*** Minder buzzed. ***You each have different jobs, so you'll be going to different places.*** 
 
-"Oh. Okay. So I'll be going to the Helper area of the Hive Center or something?" AmberHoney asked, roughly gesturing at around two-thirds of the Hive. 
+"Oh. Okay. So I'll be going to the Helper area of the Hive Center or something?" AmberHoney asked, roughly gesturing at around two-thirds of the Hive. "Makes sense—stick me where everything connects, and I won't even have to burn my bad wing flying laps." 
 
 ***Um... sure,*** Minder buzzed. ***DewDrop, you're going to the E3 Comb. It's directly above your hex.*** 
 
@@ -706,8 +701,7 @@ SilverWing slowly added more movements and complexity to the exercise, until Dew
 
 "Well," PollenStem buzzed. "First, 
 
-## Chapter 
-
+## Chapter 9 
 "I left for the W7, which I'm sure you heard from Minder. I don't know why, maybe it was like an initiation or something. 
 
 Landing on W7, there was a bee with 3 gold strips, a Minder. I've never seen one in real life before! She told me her name was AzureWind. She brought me inside. The W7 Comb wasn't really a Comb after all. It was more like the Hive Center, but smaller and hidden inside the Comb. There were piles of honey everywhere, and every single bee there was a Minder. AzureWind brought me over to something that looked like a big, incomplete hex. 
@@ -812,8 +806,7 @@ PollenStem stuck out her tongue at AmberHoney, "ANYWAYS, I then proceeded to sho
 
 "Bleh," DewDrop buzzed before Minder forced him to sleep. 
 
-## Chapter 
-
+## Chapter 10 
 "Good morning," DewDrop buzzed. *Why do I feel such deva ju? Is it deva ju or like what* ***It's deja vu*** *Oh okay thanks PollenStem. WAIT, POLLENSTEM?!?* ***Hai~*** After doing a quick lap around the Comb, he flew up to the top of E3. SilverWing wasn't there today, but another bee called ThistleSpoke was gathering bees to race. 
 
 "What do we get if we win?" one bee asked. 
