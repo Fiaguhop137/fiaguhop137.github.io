@@ -966,13 +966,16 @@ So each bee is attunted and misttuned to a power and so if you take the top two 
 | teleportation | telepathy | dream walking | 
 | teleportation | telekinesis | teleporting objects(instead of making portals and moving objects) | 
 
+later we get into the truly scary bits with portal moving-often called the most bloody tabilist art. imagine moving a portal halfway through someone and then closing it
+also at advaced levels wax reshaping is just midnight aether type shit
+
 BraveDewDrop is a Dark Navy bee with thin yellow stripes that is brave but kinda dumb, has indestructible plot armor, Attuned to Telekinesis, Allergic to Snapdragon flower, Misattuned to Telepathy, 
 
 SmartAmberHoney is a Orange bee with even black stripes that is Balanced, Smart, Loyal, Slow, Touchy about people getting her name right, Good at finding nectar, Attuned to Telepathy, Left wing is clipped, Misattuned to Teleportation, 
 
 SwiftPollenStem is a Lime bee with thin black stripes that is Balanced, Swift, Timid, Has a lot of Tabilist skill, Attuned to Teleportation, Unable to blend in, Misattuned to Telekinesis, 
 
-uh there will be 3 books: bumble, honey, and hive
+uh there will be 3 books: bumble, honey, and wasp
 
 bumble is already seen
 
