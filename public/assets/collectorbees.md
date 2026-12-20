@@ -980,3 +980,50 @@ SmartAmberHoney is a Orange bee with even black stripes that is Balanced, Smart,
 
 SwiftPollenStem is a Lime bee with thin black stripes that is Balanced, Swift, Timid, Has a lot of Tabilist skill, Attuned to Teleportation, Unable to blend in, Misattuned to Telekinesis, 
 
+---
+
+## Editorial Review & Worldbuilding Notes
+
+*Notes on voice, pacing, character distinctiveness, worldbuilding consistency, prose craft, and next steps from the Prologue through Chapter 9 and the brainstorming notes.*
+
+### Overall Strengths
+
+- **Voice & humor:** DewDrop's narration lands jokes naturally—like `"Tabilililismifedingisted"` (Ch. 6) and ending up flat on his back `"contemplating his life choices"` (Ch. 4).
+- **Dynamic antagonist-mentor:** Minder flips from polite guide to sarcastic taskmaster (`"Go to the Hive Center or starve. Your choice"`, Ch. 3), giving mundane chores sharp friction.
+- **Creepy early dread:** The lime strip erasing itself from DewDrop's vision (Ch. 1) and IvyBurr's wings freezing mid-flight (Ch. 2) immediately prove this hive is more controlling than it looks.
+- **Warm trio chemistry:** AmberHoney, PollenStem, and DewDrop banter like real friends (`"You can only call me DewNap if I can call you Amber"`, Ch. 7), making readers care when Minder splits them up.
+
+### Story & Character Notes (Prologue & Chapters 1–9)
+
+- **DewDrop (POV Lead · Dark Navy | Notes: Attuned Telekinesis, Misattuned Telepathy):** Earnest and observant, he grounds the strange hive rules well. The notes want him clueless and deferring to AmberHoney and PollenStem, yet in Ch. 5 he pins full Fighter BloomFeather on his first try. Giving him one clearer early flaw—or letting his clumsiness in Ch. 7 stick—will keep him from feeling overpowered too soon.
+- **AmberHoney (Helper · Orange | Notes: Attuned Telepathy, Misattuned Teleportation):** Easily the most vivid personality in Ch. 1–4: impulsive, competitive, and fiercely loyal. After her wing tear, though, she mostly fades into off-screen Helper training (Ch. 5, 7) and exposition (Ch. 6). Bringing her clipped wing and smarts back into active scenes—especially before her future Hive-Minder arc—will keep the trio balanced.
+- **PollenStem (Tabilist · Lime | Notes: Attuned Teleportation, Misattuned Telekinesis):** Strong mystery center: anxious about people inside her head, glowing lime, and reluctant to become a Minder who controls others. That inner conflict works well in Ch. 6–8, and letting her show a little vulnerability alongside her exaggerated bragging (`"Suuure… She spent 3 hours trying to make a wax ball move"`, Ch. 8) keeps her grounded.
+- **Pacing, side cast & chapter markers:** Chapters 1–4 follow a crisp day-by-day rhythm, though the Prologue promises tryouts `"Tomorrow"` while Ch. 1 covers naming and flying before tryouts actually begin in Ch. 3. Chapter 5 compresses several days into one blur so DewDrop's Fighter exam gets full page time while AmberHoney and PollenStem pass off-screen. Side characters pop immediately—perky CheeryCherryCheer, stern ThornPetal, warm SunDrop, and ominous LeafShine—so keeping them recurring pays off. Once the chapter order settles, replacing identical `Chapter` headings with numbered working titles will make editing and pacing checks much easier.
+
+### Worldbuilding & Draft Inconsistencies
+
+The hive world is super inventive: the **Prefix + Root + Suffix** naming rule feels earned (especially when DewDrop threatens to drop AmberHoney's suffix), the **Tabilist** synergies (like Telekinesis + Telepathy = mind control and Teleportation + Telepathy = dream walking) spark real plot ideas, and the **wing drying** reveal—wet wax kept on wings so the Hive can shoot anyone down—recontextualizes IvyBurr's banishment chillingly well. Contrast that against the honey bees' rotating-queen democracy and the "cruel but undeniably efficient" wasps, and you have strong faction texture.
+
+| Element | In Chapters 1–9 | In Brainstorming Notes |
+| :--- | :--- | :--- |
+| Teleportation cost | PollenStem walks straight through north/south wax walls by intent alone (Ch. 8). | Requires honey plus a small flat wax piece to serve as a portal. |
+| PollenStem's magic | First manifests Telepathy (Ch. 6); AzureWind calls dream walking `"a Telepathy skill"` (Ch. 9). | Attuned to Teleportation; dream walking is the Teleportation + Telepathy synergy. |
+| S7 Comb location | PollenStem practices long-distance Telepathy with Minder AzureWind at S7 (Ch. 9). | S combs hold 1st-class workers; golden-strip Minders belong in W or Hive Center. |
+| "Minder" rank | Minders carry 3 golden strips above all silver worker tiers. | Also listed inside 1st-class workers (1 silver strip), creating a duplicate title. |
+| Lime head strip | Blocks Minder's telepathy; Minder erases mentions from DewDrop's mind (Ch. 8). | Strip hierarchy and magic notes don't mention this blocking mechanic yet. |
+| Nomination rule | Not introduced in Chapters 1–9 yet. | Future snippet cites `"can't nominate the person who nominated you"` without listing it in the hierarchy rules. |
+
+### Prose & Craft Notes
+
+- **POV and pronoun slips:** The draft is mostly third-person limited, but DewDrop's inner voice occasionally slips into first-person `I`/`my` (`"As if something was actively erasing it from my vision."` Ch. 1; `"I didn't expect the Helper training place thingy to be in the Hive Center."` Ch. 4; `"It felt like I'd had my stinger handed to me."` Ch. 4). Also check WaxNectar's pronouns in Ch. 1—called `she` by AmberHoney and `him` by DewDrop in adjacent paragraphs.
+- **Dialogue tags and punctuation:** `buzzed` carries almost every spoken line in early chapters; mixing in physical beats or leaving speakers untagged in two-person banter will smooth the rhythm. Watch comma splices after exclamation marks (`"Oof!" Pollen buzzed, "Get off me, you great lump!"` Ch. 1) and unpunctuated telepathic threads (`"Why do I feel such deva ju? Is it deva ju or like what It's deja vu…"` Ch. 9). Adding italics or line breaks for telepathy (separate from spoken quotes) will help readers track who is talking in Ch. 8–9.
+- **Showing vs. telling:** Your strongest moments are sensory and physical—like IvyBurr's trembling wings encased in `"wet honey"` (Ch. 2) and SunDrop explaining wax malleability (Ch. 4). Where Ch. 5 rushes through tryouts (`"The next few days were a blur"`), one short concrete beat from AmberHoney's Helper test would keep the emotional payoff earned.
+- **Typos and consistency:** Quick line-edit catches: `a antenna`, `Healering` (Ch. 1); `anywasy`, `you nee-actually` (Ch. 3); `beside ThornPetal` (Ch. 5); and straight vs. curly quote marks mixed across chapters. Standardize `Hive Center`, `Good morning`, and `Goldenrod` capitalization—and watch `strips` vs. `stripes` in the notes.
+
+### Prioritized Next Steps
+
+1. **Lock down the Tabilist and rank canon.** Decide whether PollenStem's Ch. 8 wall-walk is an exception (raw strength) or needs a flat wax piece, move S7 Minder training to W7/Hive Center (or explain the outpost), and remove the duplicate `minder` under 1st-class workers.
+2. **Seed the wing-drying and nomination rules early.** One brief hint in Ch. 1–2 about wet wax staying on adult wings—and one line in Ch. 5 explaining Hiver nominations—will make future reveals land without feeling sudden.
+3. **Give AmberHoney a scene back in Ch. 10.** Let readers see her Helper role in action and test whether her clipped wing or sharp mind gives her an edge when the Queen's old hex and LeafShine resurface.
+4. **Format telepathy cleanly and run one POV pass.** Pick a consistent cue (like italics) for `Tabiled` dialogue so Ch. 6–9 read effortlessly, fix the Ch. 1 and Ch. 4 first-person slips, and unify straight/curly quotes.
+5. **Add working chapter titles.** Even simple placeholders (e.g., *1: Wings Dried*, *2: IvyBurr*, *9: LeafShine*) will help spot pacing gaps—like the Prologue's `"Tomorrow"` promise vs. Ch. 3 tryouts—before drafting further.
