@@ -33,7 +33,7 @@ Pollen landed beside Dew. Amber landed on Pollen.
 
 "What's wrong, Pollen?" Dew asked. 
 
-"Nothing much," Pollen answered. "It's just that I don't like the idea of someone poking around our heads." 
+"Nothing much," Pollen admitted. "It's just that I don't like the idea of someone poking around our heads." 
 
 "It'll be fine," Amber tried to relieve Pollen's apprehension. "Don't worry so much!" 
 
@@ -47,27 +47,27 @@ A voice sounded in Dew's head. It felt almost like he was thinking it, but he kn
 
 Amber's eyes widened just as DewDrop felt Minder leave his mind. 
 
-"Hey guess what?" Amber answered. "My name's AmberHoney now! And you'd better get it right!" 
+"Hey, guess what?" Amber exclaimed. "My name's AmberHoney now! And you'd better get it right!" 
 
 "Nice," DewDrop responded, "Mine's DewDrop." 
 
-"Cool!" Pollen answered. "But I haven't gotten mine yet." 
+"Cool!" Pollen exclaimed. "But I haven't gotten mine yet." 
 
-"Then how are your wings dried?" AmberHoney answered. "I thought that was something they did manually." 
+"Then how are your wings dried?" AmberHoney asked. "I thought that was something they did manually." 
 
 "I don't know," Pollen responded quizzically. "Wasn't there supposed to be someone talking to us in our heads?" 
 
-"Yeah," DewDrop answered. "Our Minder." 
+"Yeah," DewDrop confirmed. "Our Minder." 
 
 "Huh," Pollen guessed. "Maybe they missed me?" 
 
-"Maybe," AmberHoney answered. "Whatever, I'm sure it'll be fine." 
+"Maybe," AmberHoney reassured her. "Whatever, I'm sure it'll be fine." 
 
 ***Hello, DewDrop,*** Minder's voice appeared in DewDrop's head again. ***Did I hear that Pollen didn't get a name?*** 
 
 "Yes," DewDrop buzzed. "But her wings are dry." 
 
-***Huh. I can't enter her mind,*** Minder answered. ***That's weird. I'm going to take control of your voice now.*** 
+***Huh. I can't enter her mind,*** Minder murmured. ***That's weird. I'm going to take control of your voice now.*** 
 
 "Wait, wha-" 
 
@@ -75,7 +75,7 @@ Amber's eyes widened just as DewDrop felt Minder leave his mind.
 
 "-t?" DewDrop finished. "Wow. I think Minder just talked through me. That felt so weird... " 
 
-"Talk about creepy," Pollen answered. "Well you, or well, Minder, told me to go to the Hive Center, so I guess I'm coming with you." 
+"Talk about creepy," Pollen muttered. "Well you, or well, Minder, told me to go to the Hive Center, so I guess I'm coming with you." 
 
 The three flew off to the center of the Hive. They came in the main entrance and landed. The main entrance led into a massive hex that seemed to stretch on forever. 
 
@@ -85,7 +85,7 @@ The Hiver spoke briefly to her and gestured left. Pollen flew off to the other s
 
 DewDrop and AmberHoney stepped up to the Hiver next. 
 
-"Uh like, this Minder bee sent us here for strips," DewDrop replied, stepping in front. "We just got our wings dried." 
+"Uh, like, this Minder bee sent us here for strips," DewDrop explained, stepping in front. "We just got our wings dried." 
 
 The Hiver directed them to a bee with two silver strips. He handed them each three silver strips, which they put on. 
 
@@ -113,23 +113,23 @@ AmberHoney inched past him as he was sightseeing, so he tucked his wings in and 
 
 They burst out into open air, DewDrop ahead by a antenna. He'd never been out of the hive before. It was exhilarating. 
 
-"Hey, not fair!" she replied, her competitive spirit flaring. DewDrop could hear the playful annoyance in her voice as he beat her by a wingbeat to the daisy. 
+"Hey, not fair!" she protested, her competitive spirit flaring. DewDrop could hear the playful annoyance in her voice as he beat her by a wingbeat to the daisy. 
 
 "I win!" DewDrop cheered, landing firmly on a petal. 
 
-"Just you wait," AmberHoney replied, smirking as she landed beside him. "This isn't over yet!" 
+"Just you wait," AmberHoney teased, smirking as she landed beside him. "This isn't over yet!" 
 
 Just then, a voice filled DewDrop's head, ***Your friend Pollen is almost done. You'll want to greet her, I'm sure. Go to the Hive Center if you wish to meet her.*** 
 
 AmberHoney looked at DewDrop, "Did you just get the same message I did?" 
 
-"Yes," DewDrop answered. "Now come on, let's go!" 
+"Yes," DewDrop agreed. "Now come on, let's go!" 
 
 The two flew toward the Hive Center. AmberHoney got there first, followed shortly by DewDrop. 
 
 "Hey, where's Pollen?" DewDrop wondered aloud. 
 
-***She'll be out shortly. Have patience,*** Minder replied telepathically. 
+***She'll be out shortly. Have patience,*** Minder reminded him telepathically. 
 
 As Minder finished speaking, Pollen came out, "Hi! There was something weird about my mind, and they had to stick this thing on my leg, but I'm good to go now, and my new name is PollenStem! Also, I got my silver strips too." 
 
@@ -137,7 +137,7 @@ PollenStem turned around so they could see her leg, which had a small lime color
 
 The lime strip near her head fuzzed and seemed to become a piece of PollenStem's body, but if DewDrop turned his head too quickly he could still catch a glimpse. *As if something was actively erasing it from my vision*. Then, the memory of it was just... gone. Like it was plucked from his mind and thrown away. DewDrop shook his head, wondering what he'd been looking at, with only a distant feeling of unease lingering behind. 
 
-"Sooo... " AmberHoney answered. "Do you wanna go see what the Hive is like from above?" 
+"Sooo... " AmberHoney wondered aloud. "Do you wanna go see what the Hive is like from above?" 
 
 "Absolutely!" PollenStem agreed. "Race you to the entrance!" 
 
@@ -147,11 +147,11 @@ The entrance of the Hive quickly approached. PollenStem quickly overtook AmberHo
 
 AmberHoney flew faster and faster, catching up to both of them, but she went too fast and crashed into the side of the Hive, just a little off the entrance. A crack split the air from her left wing, and AmberHoney dropped out of the sky. 
 
-"Amber!" DewDrop replied, using her old name in panic. 
+"Amber!" DewDrop cried, using her old name in panic. 
 
 "Are you okay?" PollenStem zoomed closer. 
 
-"Yeah... " AmberHoney answered. "But the name... is AmberHoney now... " She trailed off, and DewDrop noticed her left wing had a little tear, "First day flying... and I crash... " 
+"Yeah... " AmberHoney murmured. "But the name... is AmberHoney now... " She trailed off, and DewDrop noticed her left wing had a little tear, "First day flying... and I crash... " 
 
 ***Healers are coming. They'll be here shortly,*** Minder's voice appeared again, startling DewDrop. 
 
@@ -161,7 +161,7 @@ Four bees lifted AmberHoney and brought her to the Hive Center. The one who had 
 
 DewDrop wasn't too sure, but he figured the healer bees would heal her. *That was, after all, their job. Healering is, after all, one of the more coveted positions in the Hive. I just thought 'after all' twice in a row an-* ***DewDrop it's almost curfew. I'm sending someone down to show you your new hexes.*** 
 
-"Wait!" DewDrop replied, concerned, "What about AmberHoney?" 
+"Wait!" DewDrop called anxiously, "What about AmberHoney?" 
 
 ***She'll be fine,*** Minder reassured him. ***The Healers know what they're doing.*** 
 
@@ -173,7 +173,7 @@ A bee came buzzing down. The single shiny silver strip marked it as a first-clas
 
 "Hey. My name," She paused for breath, "is AmberHoney." 
 
-"We know!" PollenStem answered. "You told us." 
+"We know!" PollenStem reminded her. "You told us." 
 
 The bee flew off, and PollenStem followed. DewDrop followed them, marveling at how much smaller the Hive looked when he could fly. 
 
@@ -191,15 +191,15 @@ They soon reached the third-class worker hexes. "Well, here you are," their guid
 
 For a moment, AmberHoney looked sad, but she quickly covered it up. "I'm fine, honestly!" AmberHoney buzzed. "My left wing will take a while to heal, but other than that, I'm all okay now." 
 
-"Lemme see that," PollenStem answered. AmberHoney obligingly turned around, showing a small tear in her wing. Wax filled the gap, allowing her to fly, but it would never be as good as before. 
+"Lemme see that," PollenStem offered. AmberHoney obligingly turned around, showing a small tear in her wing. Wax filled the gap, allowing her to fly, but it would never be as good as before. 
 
 PollenStem inspected it, then moved the wax around a little, making it blend in with the wing more. 
 
-"Hey, that feels a little better," AmberHoney replied, flapping her wings optimistically. 
+"Hey, that feels a little better," AmberHoney remarked, flapping her wings hopefully. 
 
-"Well, goodnight," DewDrop answered. 
+"Well, goodnight," DewDrop murmured. 
 
-"Night," PollenStem answered. 
+"Night," PollenStem echoed. 
 
 "Sleep tight," AmberHoney buzzed. 
 
@@ -212,13 +212,13 @@ DewDrop woke up early in the morning.
 
 *Or, no... I didn't think that. It must have been Minder. It's so hard to tell the difference.* 
 
-"Where are we working?" DewDrop spoke in response to Minder, but accidentally woke up PollenStem. AmberHoney was already awake, testing the repaired seam on her left wing. 
+"Where are we working?" DewDrop asked Minder, but accidentally woke up PollenStem. AmberHoney was already awake, testing the repaired seam on her left wing. 
 
 She flapped it a few times before asking, "What?" 
 
-***A new flower patch has been found by scouts. Collect as much nectar as you can from it,*** Minder answered. ***It needs to be tested for potency.*** 
+***A new flower patch has been found by scouts. Collect as much nectar as you can from it,*** Minder instructed them. ***It needs to be tested for potency.*** 
 
-"Okay," AmberHoney answered. 
+"Okay," AmberHoney agreed. 
 
 "Okay, what?" PollenStem looked confused. 
 
@@ -242,7 +242,7 @@ DewDrop landed first and joined the line. A Hiver monitored the workers.
 
 "That's not enough," the Hiver growled. "This is your third offense. You must now face the consequences for disobedience," The Hiver used her forelegs to scratch off the silver on the third strip. All the strips were black now, scratched and ruined, "IvyBurr, you are banished from the Hive indefinitely." 
 
-"No, please," the bee, IvyBurr, answered. "I have nowhere else to go!" 
+"No, please," IvyBurr pleaded. "I have nowhere else to go!" 
 
 The Hiver turned away, the line shuffling forward. The bee in front of DewDrop barely looked up as she deposited her nectar. 
 
@@ -254,7 +254,7 @@ IvyBurr flew out of the Hive, wings trembling, as if they were trying to resist 
 
 She finished quickly, then PollenStem stepped up. The Hiver frowned, but she got through safely. DewDrop breathed a sigh of relief. 
 
-"She just got kicked out! Does nobody care?" DewDrop spoke after they were safely back at the hexes. 
+"She just got kicked out! Does nobody care?" DewDrop burst out after they were safely back at the hexes. 
 
 "I didn't know that happened if you don't get enough!" AmberHoney buzzed anxiously. 
 
@@ -266,16 +266,16 @@ She finished quickly, then PollenStem stepped up. The Hiver frowned, but she got
 
 "Okay?" DewDrop buzzed. "I still have some left over, so should we leave it in the hexes?" 
 
-"Yes!" PollenStem answered. "And since honey ripens faster when spread thinly, we can spread it across a much larger surface together!" 
+"Yes!" PollenStem exclaimed. "Since honey ripens faster when spread thinly, we can spread it across a much larger surface together!" 
 
-"I gave the Hiver all my nectar," AmberHoney answered. "I didn't want her to say it wasn't enough." 
+"I gave the Hiver all my nectar," AmberHoney confessed. "I didn't want her to say it wasn't enough." 
 
 ### Chapter Three 
 Back at their hexes, the three bees carefully spread their leftover nectar over DewDrop's hex. AmberHoney smoothed the top with her forelegs, making sure it would dry evenly. 
 
-"Looks good," DewDrop answered. "Except now my hex is covered in wet sticky stuff." 
+"Looks good," DewDrop remarked. "Except now my hex is covered in wet sticky stuff." 
 
-"Hopefully we won't need it though," AmberHoney answered. "It's better just to succeed on the free tries." 
+"Hopefully we won't need it though," AmberHoney added. "It's better just to succeed on the free tries." 
 
 "Well it's good to start saving up early," PollenStem remarked. "At this rate we should have enough for another attempt by the end of our learner grace period." 
 
@@ -283,7 +283,7 @@ Back at their hexes, the three bees carefully spread their leftover nectar over 
 
 "Well hopefully at least two of us make it," PollenStem buzzed. 
 
-"I don't know about you, but if anyone fails I'm staying behind with them," AmberHoney answered. "Then we can try again together and they won't be alone." 
+"I don't know about you, but if anyone fails I'm staying behind with them," AmberHoney promised. "Then we can try again together and they won't be alone." 
 
 "Same," DewDrop agreed. 
 
@@ -291,67 +291,67 @@ Back at their hexes, the three bees carefully spread their leftover nectar over 
 
 ***Go to the Hive Center to get your daily rations,*** Minder interrupted. 
 
-"But we just got here!" DewDrop answered. 
+"But we just got here!" DewDrop protested. 
 
-***Don't argue with me,*** Minder answered. DewDrop felt an odd tingle in his wings before they, acting of their own accord, crashed him directly into the floor. *This must be similar to what IvyBurr's Minder did to her.* 
+***Don't argue with me,*** Minder warned. DewDrop felt an odd tingle in his wings before they, acting of their own accord, crashed him directly into the floor. *This must be similar to what IvyBurr's Minder did to her.* 
 
-"Oww... " DewDrop replied, rubbing his head. 
+"Oww... " DewDrop groaned, rubbing his head. 
 
-"Wait, she can control our bodies?" PollenStem answered. 
+"Wait, she can control our bodies?" PollenStem asked. 
 
 "Yeah," DewDrop buzzed. "Remember she spoke through me before?" 
 
-"Your mouth is part of your body," AmberHoney answered. 
+"Your mouth is part of your body," AmberHoney pointed out. 
 
-***Proceed to the Hive Center. Ration distribution time is ending; you nee-actually, I'm so done with this stupid script. Go to the Hive Center or starve. Your choice,*** Minder answered. 
+***Proceed to the Hive Center. Ration distribution time is ending; you nee-actually, I'm so done with this stupid script. Go to the Hive Center or starve. Your choice,*** Minder ordered. 
 
-"Umm... Okay," AmberHoney replied, flying for the Hive Center. PollenStem dove after her, with DewDrop close behind. 
+"Umm... Okay," AmberHoney relented, flying for the Hive Center. PollenStem dove after her, with DewDrop close behind. 
 
 They reached the Hive Center. A small line of bees was already there, waiting for their rations. They got in line and were almost to the front when a bee shoved his way to the front. 
 
 DewDrop opened his mouth, but the glint of a lone golden strip caught his eye. His words died in his throat. The Hive-Minder bee took a handful of rations, leaving only two left. DewDrop looked at the worker bee to see if he would stop this, but he shrugged apologetically. The bee in front of DewDrop took one, leaving the three of them to share the last one. 
 
-***Congratulations,*** Minder answered. ***Now you get to starve.*** 
+***Congratulations,*** Minder announced. ***Now you get to starve.*** 
 
-"Sorry," PollenStem answered. "We should have listened to you." 
+"Sorry," PollenStem apologized. "We should have listened to you." 
 
-***Go to the garden in the back,*** Minder answered. ***Your next task is to go to the gardening tryout.*** 
+***Go to the garden in the back,*** Minder instructed. ***Your next task is to go to the gardening tryout.*** 
 
-"Tryout?" PollenStem answered. 
+"Tryout?" PollenStem asked. 
 
-***Yes,*** Minder answered. ***Once you pick a category, you can apply for second class. The categories are Helper, Gardener, or Fighter. Third-class workers just do whatever tasks are left over. Usually the ones that are... less than fun.*** 
+***Yes,*** Minder confirmed. ***Once you pick a category, you can apply for second class. The categories are Helper, Gardener, or Fighter. Third-class workers just do whatever tasks are left over. Usually the ones that are... less than fun.*** 
 
 "Fighters?" DewDrop buzzed. 
 
-***You wouldn't see them much,*** Minder answered. ***But they guard the Hive from wasps.*** 
+***You wouldn't see them much,*** Minder explained. ***But they guard the Hive from wasps.*** 
 
-"That sounds interesting," DewDrop answered. 
+"That sounds interesting," DewDrop perked up. 
 
-"I don't know... " AmberHoney answered. "Fighting sounds hard, I'd rather just help people out! I do that most of the time anyway." 
+"I don't know... " AmberHoney hesitated. "Fighting sounds hard, I'd rather just help people out! I do that most of the time anyway." 
 
-"Can we fly while we talk? I don't want to be late again," PollenStem answered. 
+"Can we fly while we talk? I don't want to be late again," PollenStem urged. 
 
-"'Kay," AmberHoney replied, opening her wings and jumping into the air. 
+"'Kay," AmberHoney agreed, opening her wings and jumping into the air. 
 
 DewDrop flew after her, followed closely by PollenStem. 
 
 "I think I'd rather see all the jobs first... " PollenStem buzzed. "Then I'd know what I was signing up for!" 
 
-***That is what the tryouts are for,*** Minder answered. ***You'll get five of each kind, then three application attempts. After that, you'll get assigned more specialized jobs. If you fail your third application, you have to wait a week before you can try again, and it costs honey.*** 
+***That is what the tryouts are for,*** Minder explained. ***You'll get five of each kind, then three application attempts. After that, you'll get assigned more specialized jobs. If you fail your third application, you have to wait a week before you can try again, and it costs honey.*** 
 
-"That doesn't seem too hard," AmberHoney answered. 
+"That doesn't seem too hard," AmberHoney commented. 
 
-***It isn't,*** Minder answered. ***Almost every capable bee can get in. The tests may be a bit harder than what you're imagining, though.*** 
+***It isn't,*** Minder assured her. ***Almost every capable bee can get in. The tests may be a bit harder than what you're imagining, though.*** 
 
-"Hey, is that the garden?" DewDrop answered. Instead of a response, all DewDrop got was a sense of affirmation. Up ahead, DewDrop saw a wide expanse of flowers, with hundreds of bees buzzing around. 
+"Hey, is that the garden?" DewDrop asked. Instead of a response, all DewDrop got was a sense of affirmation. Up ahead, DewDrop saw a wide expanse of flowers, with hundreds of bees buzzing around. 
 
 "Hello! Are you the new learners?" A cheerful voice interrupted DewDrop's train of thought, "I'm here to guide you around for today." 
 
 DewDrop started to talk, but AmberHoney cut him off, "Hi! My name's AmberHoney. What's yours?" 
 
-"I'm CheeryCherryCheer!" CheeryCherryCheer answered. "It's a bit hard to say, I'm afraid." 
+"I'm CheeryCherryCheer!" CheeryCherryCheer introduced herself. "It's a bit hard to say, I'm afraid." 
 
-"Wow!" PollenStem answered. "What'd you do to get the first part?" 
+"Wow!" PollenStem exclaimed. "What'd you do to get the first part?" 
 
 "A Hiver saw me being cheerful, and he thought it'd be funny," CheeryCherryCheer laughed, "But anyways, we should get to the tryouts. Follow me!" 
 
@@ -361,7 +361,7 @@ CheeryCherryCheer flew off towards a flower patch that looked a little more dead
 
 "No," CheeryCherryCheer buzzed. "Like pollen. The nectar would either be unsalvageable or still in the flower by now." 
 
-"AmberHoney," CheeryCherryCheer answered. "You wanna help me lift the branch? DewDrop and PollenStem can pick up the pollen by themselves." 
+"AmberHoney," CheeryCherryCheer called. "You wanna help me lift the branch? DewDrop and PollenStem can pick up the pollen by themselves." 
 
 ***That was so considerate of CheeryCherryCheer! AmberHoney obviously couldn't fly back and forth as quickly as me or DewDrop, so she let her help with the task that demands less flight.*** DewDrop thought he thought. 
 
@@ -371,11 +371,11 @@ CheeryCherryCheer flew off towards a flower patch that looked a little more dead
 
 The four bees regrouped and plucked all the damaged flowers out. When they got back, CheeryCherryCheer showed them how to sort the pollen. 
 
-A gardener came over, picked up the good pollen and left. Another grabbed the bad pollen and dumped it into a hole in the ground. "Thanks! The learners are doing well!" She answered. 
+A gardener came over, picked up the good pollen and left. Another grabbed the bad pollen and dumped it into a hole in the ground. "Thanks! The learners are doing well!" CheeryCherryCheer called after them. 
 
-"Looks like the sun is setting! You'd better get back to your hexes. I'll finish up here," CheeryCherryCheer replied, grabbing the last of the scattered pollen. 
+"Looks like the sun is setting! You'd better get back to your hexes. I'll finish up here," CheeryCherryCheer called, grabbing the last of the scattered pollen. 
 
-"Thanks for teaching us!" AmberHoney answered. "That was fun!" 
+"Thanks for teaching us!" AmberHoney called. "That was fun!" 
 
 PollenStem led the way to their hexes, and they snuggled in to sleep. 
 
@@ -386,37 +386,37 @@ PollenStem led the way to their hexes, and they snuggled in to sleep.
 
 ***GET UP!*** Minder screamed into their heads. 
 
-"I'm up!" AmberHoney replied, then promptly fell asleep again. 
+"I'm up!" AmberHoney protested, then promptly fell asleep again. 
 
 Minder then had DewDrop and AmberHoney toss themselves out of their hexes. PollenStem was dragged leg-first down after them. 
 
 The three fell in a decidedly undignified pile on the floor. 
 
-***Fighter tryouts soon.*** Minder answered. ***They don't take kindly to latecomers.*** 
+***Fighter tryouts soon.*** Minder reminded them. ***They don't take kindly to latecomers.*** 
 
-"What," a voice behind them answered. "Is the meaning of this?" 
+"What," a voice behind them demanded. "Is the meaning of this?" 
 
 DewDrop extracted himself from the pile and turned around. A large, intimidating bee stood behind him. 
 
 "Follow me!" The bee barked. "My name is ThornPetal." 
 
-"Okay?" AmberHoney replied, having detached herself from PollenStem. 
+"Okay?" AmberHoney asked, having detached herself from PollenStem. 
 
-"Follow me!" ThornPetal answered. 
+"Follow me!" ThornPetal ordered. 
 
 "But-" AmberHoney buzzed, but it died in her throat. 
 
-"No buts!" ThornPetal answered. 
+"No buts!" ThornPetal snapped. 
 
-"AmberHoney. Chill," PollenStem replied, shoving her gently. 
+"AmberHoney. Chill," PollenStem urged, shoving her gently. 
 
 ThornPetal flew toward the S5 Comb. 
 
-***This is the place you saw yesterday, when you and AmberHoney were racing,*** Minder answered. ***If you're interested, I can speed up the application process for you.*** 
+***This is the place you saw yesterday, when you and AmberHoney were racing,*** Minder reminded him. ***If you're interested, I can speed up the application process for you.*** 
 
 *I don't know if you can hear me, but that'd be great!* DewDrop thought. 
 
-***I'll put in an early request. You still have to do your helper and gardener tryouts, but I can have your request accelerated,*** Minder answered. ***And yes, I can hear your thoughts. It's kinda my job.*** 
+***I'll put in an early request. You still have to do your helper and gardener tryouts, but I can have your request accelerated,*** Minder promised. ***And yes, I can hear your thoughts. It's kinda my job.*** 
 
 Dozens of bees stood in rows, grappling with each other. Every now and then, a bee spiraled into the air. DewDrop flew down, and ThornPetal directed him to a bee not much larger than himself with only one silver strip. 
 
@@ -424,27 +424,27 @@ Dozens of bees stood in rows, grappling with each other. Every now and then, a b
 
 "Hey," the bee introduced herself. "I'm SilverWing." 
 
-"Hi," DewDrop answered. "I'm DewDrop. Umm... So, do we fight now or... ?" 
+"Hi," DewDrop greeted her. "I'm DewDrop. Umm... So, do we fight now or...?" 
 
-"Yah," SilverWing replied. 
+"Yah," SilverWing confirmed. 
 
 All DewDrop saw was a flash of silver, and suddenly he was on his back lying on the floor, contemplating his life choices. DewDrop got up awkwardly. 
 
 "Are you okay? I hope I didn't hurt you!" SilverWing buzzed. 
 
-"I'm fine," DewDrop answered. "But I think my ego is bruised." 
+"I'm fine," DewDrop assured her. "But I think my ego is bruised." 
 
 "Hey!" ThornPetal barked at SilverWing, "Go easy on him. He's new!" 
 
 "Sorry, ThornPetal," SilverWing apologized. 
 
-"Hey SilverWing!" a bee answered. "Leave some for the rest of us, okay?" 
+"Hey, SilverWing!" a bee called. "Leave some for the rest of us, okay?" 
 
 "You're a natural," ThornPetal praised DewDrop. "Those were some pretty good reflexes." *It didn't feel that way. It felt like I'd had my stinger handed to me.* 
 
 SilverWing gave DewDrop a nod, "Not bad for a learner. You've got fast reflexes. Just... try not to use your face as a landing pad next time." 
 
-"Thanks," DewDrop answered. ThornPetal nodded once, almost imperceptibly, but that was enough to make him stand a little taller. 
+"Thanks," DewDrop murmured. ThornPetal nodded once, almost imperceptibly, but that was enough to make him stand a little taller. 
 
 "All right," ThornPetal barked. "That's enough for this morning. You three-" she gestured at DewDrop, AmberHoney, and PollenStem "-report back tomorrow afternoon. Everyone else- we break for lunch, then five laps around the Hive." 
 
@@ -470,7 +470,7 @@ PollenStem's attempt went about as badly as DewDrop's did, sliding off immediate
 
 For the next hour, they worked on the wall until it looked good as new. SunDrop led them outside, and they put a fresh layer of wax on it. 
 
-"That's it for today," SunDrop answered. "We'll be doing similar things for the next four tryouts, so I'll see you again soon." 
+"That's it for today," SunDrop announced. "We'll be doing similar things for the next four tryouts, so I'll see you again soon." 
 
 ### Chapter Five 
 The next few days were a blur. In the mornings, he'd go to a tryout. He always looked forward to the fighter ones, and was even starting to get the hang of it. There were always lots of bees there, and he'd never fought someone twice besides ThornPetal yet. 
@@ -495,7 +495,7 @@ The next few days were a blur. In the mornings, he'd go to a tryout. He always l
 
 In the afternoons, another tryout. Fighter, gardener, helper, cycling in a loop. Eventually, they ended. 
 
-***No tryouts today. Report to the Hive center for your first application,*** Minder answered. 
+***No tryouts today. Report to the Hive center for your first application,*** Minder informed them. 
 
 DewDrop flew to the Hive center, buzzing with anticipation. He was already sure he'd be a Fighter, knowing that it would be easy, confident that his future was sure. 
 
@@ -505,7 +505,7 @@ DewDrop flew to the Hive center, buzzing with anticipation. He was already sure 
 
 "DewDrop." 
 
-"Okay. I'll send someone to your hex later. Wher-. Nevermind. It seems your Minder has already set things up for you," The Hiver replied, surprised. 
+"Okay. I'll send someone to your hex later. Wher— never mind. It seems your Minder has already set things up for you," the Hiver remarked, surprised. 
 
 ***You're welcome.*** 
 
@@ -575,11 +575,11 @@ DewDrop noticed PollenStem already had two silver strips. She hurried over to hi
 
 "Yeah! Wait- what did you end up becoming?" DewDrop asked, letting the Hiver take off his silver strips. 
 
-"I ended up as a gardener. It's weird, I asked to apply and they were just like 'sure you got it' without testing me at all!" PollenStem spoke as the Hiver helped DewDrop put on his two new shiny strips. 
+"I ended up as a gardener. It's weird, I asked to apply and they were just like 'sure you got it' without testing me at all!" PollenStem recounted as the Hiver helped DewDrop put on his two new shiny strips. 
 
 "Oh. Well at lea-" DewDrop started, but AmberHoney smacked into him mid-sentence. CheeryCherryCheer followed close behind, and PollenStem just barely dodged her. 
 
-"Hey! Guess what? I passed! Wait, why do you only have two strips? Wait, did you pass already? Oh PollenStem you passed too! That's great! Wait, does this mean I'm the last one to pass?" AmberHoney spoke excitedly as the Hiver pulled off her old strips. 
+"Hey! Guess what? I passed! Wait, why do you only have two strips? Wait, did you pass already? Oh, PollenStem, you passed too! That's great! Wait, does this mean I'm the last one to pass?" AmberHoney babbled excitedly as the Hiver pulled off her old strips. 
 
 ***Congratulations on you all passing. The rest of the day is yours,*** Minder told them. 
 
@@ -587,31 +587,31 @@ DewDrop noticed PollenStem already had two silver strips. She hurried over to hi
 
 "You guys go ahead. I'll catch up soon," AmberHoney buzzed as the Hiver dug through a pile of strips for more second-class ones. She flexed her clipped left wing with a wry smirk. "Turns out you don't need perfect aerodynamics to be helpful." 
 
-"DewDrop, why don't you find our new hexes? I'll stay here with AmberHoney." PollenStem answered. 
+"DewDrop, why don't you find our new hexes? I'll stay here with AmberHoney." PollenStem offered. 
 
 DewDrop went to fly back to their hexes. *Wait a second. We just passed applications. Shouldn't we get new hexes? I guess they trust us to figure it out.* Grabbing the small amount of honey in the hex, he asked the nearest bee where he could find WaxNectar. Flying where they pointed him, he soon found WaxNectar with two third class bees. 
 
-"Hey, DewDrop! I'm just bringing LeafFall and GreenLeaf to their new hexes, then I can help you," WaxNectar replied, helping LeafFall get situated. 
+"Hey, DewDrop! I'm just bringing LeafFall and GreenLeaf to their new hexes, then I can help you," WaxNectar explained, helping LeafFall get situated. 
 
 "Okay, now how can I help you?" 
 
-"I need to find my second-class hex," DewDrop answered. "And also, are they separated by job?" 
+"I need to find my second-class hex," DewDrop explained. "And also, are they separated by job?" 
 
-"Oh. All the second-class hexes are over there, on the east wall. You can pick whichever one you want." WaxNectar replied, gesturing at a long row of Combs. 
+"Oh. All the second-class hexes are over there, on the east wall. You can pick whichever one you want." WaxNectar explained, gesturing at a long row of Combs. 
 
 "Wait, really?" DewDrop buzzed. 
 
 "Really what?" PollenStem asked, with AmberHoney close behind. 
 
-"WaxNectar told me we get to choose our hexes." DewDrop answered. "And that we can pick any hex from over there." 
+"WaxNectar told me we get to choose our hexes," DewDrop explained. "We can pick any hex from over there." 
 
-"Really? Huh. I guess second-class has its benefits." AmberHoney answered. 
+"Really? Huh. I guess second-class has its benefits." AmberHoney mused. 
 
-"That one feels right." PollenStem replied, pointing to one on the E3 Comb. 
+"That one feels right." PollenStem decided, pointing to one on the E3 Comb. 
 
 "Feels right?" AmberHoney asked skeptically. 
 
-"Do you have a better idea?" DewDrop replied, setting down his honey in the hex next to it. 
+"Do you have a better idea?" DewDrop asked, setting down his honey in the hex next to it. 
 
 AmberHoney sighed and put her honey down too, and was about to lie down when PollenStem gasped. DewDrop was there first, where he saw PollenStem's new hex covered in honey. 
 
@@ -626,21 +626,21 @@ PollenStem picked up a wad of it, easily a week of rations. She clumped it all u
 
 ***Who- PollenStem. Of course,*** Minder's voice entered DewDrop's mind. ***I should have known. Why else would I be unable to reach you?*** 
 
-***Uh, who's PollenStem? Not me! That's who,*** PollenStem replied, pulling out of DewDrop's mind. 
+***Uh, who's PollenStem? Not me! That's who,*** PollenStem protested, pulling out of DewDrop's mind. 
 
 "You don't think I can read DewDrop's memories? I saw you absorb that honey." Minder's voice played out again. *That's strange. Why is it that when Minder talks to PollenStem, it plays a sound, but for AmberHoney and me she just talks in our mind? Is there something different about PollenStem that makes Minder unable to reach her?* 
 
-"Don't worry. I understand now how you became a gardener so easily." Minder answered. "All Minders were gardeners at some point, and I have a feeling you'll be a very powerful Minder. Not many Tabilists can use their power without specific training." 
+"Don't worry. I understand now how you became a gardener so easily," Minder reassured her. "All Minders were gardeners at some point, and I have a feeling you'll be a very powerful Minder. Not many Tabilists can use their power without specific training." 
 
 Minder paused for a moment, as if thinking. 
 
 ***Interesting that you picked the queen's old hex.*** Minder Tabiled as she left their minds. 
 
-"Well that wasn't weird." AmberHoney answered. 
+"Well that wasn't weird." AmberHoney deadpanned. 
 
-"I guess I'm gonna be a Minder?" spoke PollenStem, confused. "Wait, I don't understand. How did my touching honey let me speak into your mind?" 
+"I guess I'm gonna be a Minder?" PollenStem asked, confused. "Wait, I don't understand. How did my touching honey let me speak into your mind?" 
 
-"I guess honey is like a power source for Tabilists," AmberHoney answered, shrugging. 
+"I guess honey is like a power source for Tabilists," AmberHoney reasoned, shrugging. 
 
 "Tabilist? What's that?" DewDrop asked. 
 
@@ -648,46 +648,46 @@ Minder paused for a moment, as if thinking.
 
 "Oh, so then I what, Tabiled you two?" PollenStem asked. 
 
-"I guess." DewDrop answered. "But wouldn't it be Tabilililismifedingisted?" 
+"I guess." DewDrop conceded. "But wouldn't it be Tabilililismifedingisted?" 
 
-"Um, no?" AmberHoney answered. "What did you even just say?" 
+"Um, no?" AmberHoney replied. "What did you even just say?" 
 
 "You can't just put random sounds after a word." PollenStem buzzed. 
 
-"I-whatever." DewDrop replied, embarrassed. 
+"I-whatever." DewDrop muttered, embarrassed. 
 
 PollenStem looked down at the floor, the lime glow fading from her stripes. 
 
 "So... I'm going to be a Minder," she murmured. "That's what Minder told us, right?" 
 
-"I guess?" AmberHoney answered. "Is that... bad?" 
+"I guess?" AmberHoney asked. "Is that... bad?" 
 
-"I don't know," PollenStem answered. "I don't want to control anyone. I don't want to throw people around or read their memories." 
+"I don't know," PollenStem admitted. "I don't want to control anyone. I don't want to throw people around or read their memories." 
 
-"Hey," DewDrop answered. "You didn't throw us around. You just... talked to us. In our heads." 
+"Hey," DewDrop began. "You didn't throw us around. You just... talked to us. In our heads." 
 
-"But Minder could," PollenStem answered. "And if I'm going to be like her... " 
+"But Minder could," PollenStem worried. "And if I'm going to be like her... " 
 
 AmberHoney looked around the hex. "Why do you think this was the Queen's old hex?" 
 
-"I don't know," PollenStem answered. "Why would Minder care?" 
+"I don't know," PollenStem admitted. "Why would Minder care?" 
 
 DewDrop walked over to the walls, examining them. They looked normal, just wax and honey like any other hex. 
 
 "There's honey everywhere," AmberHoney buzzed, gesturing at the pile. "Like someone left it here on purpose." 
 
-"For me?" PollenStem answered. "But why?" 
+"For me?" PollenStem asked. "But why?" 
 
-"Maybe Minder left it," DewDrop answered. "To help you discover your powers?" 
+"Maybe Minder left it," DewDrop suggested. "To help you discover your powers?" 
 
-"Or maybe the Queen left it," AmberHoney replied, tapping the rim of the wall with one foreleg. "Think about it. They clearly know how much power you have. Maybe she intended for you to find this." 
+"Or maybe the Queen left it," AmberHoney suggested, tapping the rim of the wall with one foreleg. "Think about it. They clearly know how much power you have. Maybe she intended for you to find this." 
 
 ### Chapter Eight 
-"Good morning," PollenStem replied, waking up DewDrop. 
+"Good morning," PollenStem greeted him, waking up DewDrop. 
 
 "Had a good sleep, DewNap?" AmberHoney teased. 
 
-"You can only call me DewNap if I can call you Amber," DewDrop replied, rubbing sleep out of his eyes. 
+"You can only call me DewNap if I can call you Amber," DewDrop bargained, rubbing sleep out of his eyes. 
 
 AmberHoney protested, "Hey! My name-" 
 
@@ -695,17 +695,17 @@ AmberHoney protested, "Hey! My name-"
 
 "Ugh, you two are impossible," PollenStem buzzed. "Don't we have jobs to do or something?" 
 
-***Now that you're done arguing,*** Minder answered. ***You each have different jobs, so you'll be going to different places.*** 
+***Now that you're done arguing,*** Minder cut in. ***You each have different jobs, so you'll be going to different places.*** 
 
 "Oh. Okay. So I'll be going to the Helper area of the Hive Center or something?" AmberHoney asked, roughly gesturing at around two-thirds of the Hive. 
 
-***Um... sure,*** Minder answered. ***DewDrop, you're going to the E3 Comb. It's directly above your hex.*** 
+***Um... sure,*** Minder agreed. ***DewDrop, you're going to the E3 Comb. It's directly above your hex.*** 
 
 "Oh, that's convenient. Wait; isn't it on S5, where I went for tryouts?" DewDrop asked, hesitating. 
 
 ***No,*** Minder corrected. ***S5 is for the first-class fighters. You are in second-class, so you are at E3.*** 
 
-"Oh," DewDrop answered. "'mkay." 
+"Oh," DewDrop mumbled. "'mkay." 
 
 The last thing he heard before flying up was Minder telling PollenStem to go to W7 instead of the garden outside. *W7? Aren't west Combs reserved for... gold stripped bees?* 
 
@@ -715,19 +715,19 @@ E3 was like any other Comb. Fighter bees were training on top. A good amount, ma
 
 "ThornPetal requested me?" DewDrop asked, surprised. 
 
-***Well no, not you specifically,*** Minder answered. ***She just asked for some new learners, because they often motivate her bees. Apparently they all really like helping new bees.*** 
+***Well no, not you specifically,*** Minder clarified. ***She just asked for some new learners, because they often motivate her bees. Apparently they all really like helping new bees.*** 
 
-"Oh," DewDrop replied, landing on the top. 
+"Oh," DewDrop acknowledged, landing on the top. 
 
 ***Good luck DewNap!*** Minder cheered. 
 
-"Hello! DewDrop, right?" SilverWing answered. "Nice to see you again and congratulations on passing first try! This is where I go when I don't train with ThornPetal." 
+"Hello! DewDrop, right?" SilverWing greeted him. "Nice to see you again and congratulations on passing first try! This is where I go when I don't train with ThornPetal." 
 
 The other bees following SilverWing's exercise had stopped. One of them was mimicking SilverWing's actions, until she realized it wasn't part of the exercise. DewDrop giggled, then walked over to the group. SilverWing started again, and while DewDrop tripped over the quick motion at first, he quickly got the hang of it. 
 
 SilverWing added a new motion to the pattern, and DewDrop tried it, failed terribly, and somehow ended up facedown in the wax. The bee next to him helped him up, and showed him the motion again, but slower. DewDrop repeated it, and fell on his face again. The bee laughed, and helped him up again, "I'm MoonShine." 
 
-"Thank you, MoonShine," DewDrop answered. MoonShine guided his arm through the motion. DewDrop did it again a few times on his own, then went to rejoin the bees. The pattern had gotten far more complex while he left, but SilverWing noticed he came back and quickly adjusted back to the simpler movement. 
+DewDrop thanked MoonShine. MoonShine guided his arm through the motion. DewDrop did it again a few times on his own, then went to rejoin the bees. The pattern had gotten far more complex while he left, but SilverWing noticed he came back and quickly adjusted back to the simpler movement. 
 
 SilverWing slowly added more movements and complexity to the exercise, until DewDrop was doing a long pattern of moves. He continued to do it until his whole body was sore, and when he flew back to his hex, he just collapsed on the floor. 
 
@@ -735,11 +735,11 @@ SilverWing slowly added more movements and complexity to the exercise, until Dew
 
 "Urgph," DewDrop buzzed. "It wasn't really tough, I just suck at it." 
 
-"Oh, I'm sure you don't suck!" PollenStem answered. "I bet my day was weirder than yours though." 
+"Oh, I'm sure you don't suck!" PollenStem reassured him. "I bet my day was weirder than yours though." 
 
 "Really?" AmberHoney asked. "What happened?" 
 
-"Well," PollenStem answered. "First... 
+"Well," PollenStem began. "First... 
 
 ### Chapter Nine 
 "I left for the W7 Comb, which I'm sure you heard from Minder. I don't know why, maybe it was like an initiation or something. 
@@ -752,7 +752,7 @@ Then AzureWind was all like 'First, I need to teach you Telepathy. Use that Hone
 
 'It's sort of like a mental barrier some Tabilists can set up to stop other Tabilists from Tabiling them,' AzureWind explained to me, 'That's why I'm talking to you right now out loud instead of Tabiling.' 
 
-'... that was a lot of big wordy words that I don't know,' I answered." 
+'... that was a lot of big wordy words that I don't know,' I admitted." 
 
 "Hang on," DewDrop interrupted, "Did you actually buzz that?" 
 
@@ -766,7 +766,7 @@ Then AzureWind was all like 'First, I need to teach you Telepathy. Use that Hone
 
 'Close your eyes. Visualize your mind as you, and a fence surrounding you, then knock down the fence.' AzureWind instructed. 
 
-'Um, I think it's down now?' I replied, unsure. 
+'Um, I think it's down now?' I guessed, unsure. 
 
 AzureWind grabbed a handful of honey, and it flashed like a bright lime color. Her stripes lit up lime as well, and then I heard her in my head. 
 
@@ -786,13 +786,13 @@ That last sentence erased itself from DewDrop's mind.
 
 ***Oh, sorry,*** Minder interrupted. ***That's my bad. Here, you should be able to remember information about it now.*** 
 
-"Oh. Um, I guess Minder did something. That's not creepy at all," AmberHoney answered. 
+"Oh. Um, I guess Minder did something. That's not creepy at all," AmberHoney remarked. 
 
 "Huh. Well anyway, as AzureWind pulled off that weird lime strip they put on me, along with one near my head I didn't know even existed," PollenStem continued. 
 
 ***Please, don't let me interrupt your story,*** Minder Tabiled. 
 
-"Well," PollenStem answered. "AzureWind pulled off the lime strips, then she showed me how to force into the minds of other bees, which I didn't really like. 
+"Well," PollenStem continued, "AzureWind pulled off the lime strips, then she showed me how to enter other bees' minds, which I didn't really like. 
 
 ***You need to learn this if you want to be a good Minder!*** AzureWind Tabiled, exasperated. 
 
@@ -810,25 +810,27 @@ That last sentence erased itself from DewDrop's mind.
 
 So with that, I absorbed some honey and thought about falling through the floor into the next hex over really hard, and then... nothing happened. Then I thought about AzureWind falling through the ground and coming out from the ceiling really extra super hard, and then... something happened! She moved a whole step! (It was totally my doing and not her) 
 
-'You can start anytime,' AzureWind answered. 
+'You can start anytime,' AzureWind prompted. 
 
 So then after thinking really super extra hard about being able to walk through wax like a portal, I just could! I learned how to teleport instantly because I'm the bestest Tabilist in the world." 
 
 "Suuuuuuuuuure," AmberHoney interrupted. 
 
-"Are you saying you don't believe me?" PollenStem answered. 
+"Are you saying you don't believe me?" PollenStem challenged. 
 
-"Yup," AmberHoney answered. 
+"Yup," AmberHoney confirmed. 
 
 ***Watch this,*** PollenStem Tabiled, picking up a glob of honey and walking through the north wall and out through the south wall. 
 
-"Okay. Sorry for doubting you," AmberHoney answered. 
+"Okay. Sorry for doubting you," AmberHoney apologized. 
+
+***It took a bit longer than what she said but that is mostly true,*** Minder confirmed PollenStem's ***totally real and very factually accurate*** story. 
 
 "I, for one, never doubted you," DewDrop buzzed. "Now tell us the rest of the story." *I totally doubted her.* 
 
 ***HEY! I CAN HEAR YOUR THOUGHTS!*** PollenStem Tabiled. *Okay well get out of my head that's so creepy.* 
 
-"Okay, well, after showing off my amazing Teleporting skills, AzureWind was all like, 'Waow you're the bestest Tabilist I've ever seen in the entire world and we should crown you queen right here because that's just how good you are!' This totally happened and wasn't even slightly exaggerated." PollenStem answered. 
+"Okay, well, after showing off my amazing Teleporting skills, AzureWind was all like, 'Waow you're the bestest Tabilist I've ever seen in the entire world and we should crown you queen right here because that's just how good you are!' This totally happened and wasn't even slightly exaggerated," PollenStem recounted. 
 
 AmberHoney snorted. 
 
@@ -843,19 +845,19 @@ PollenStem stuck out her tongue at AmberHoney, "ANYWAYS, I then proceeded to sho
 DewDrop's eyelids suddenly got way heavier. "Bleh," DewDrop managed to get out before Minder forced him to sleep. 
 
 ### Chapter Ten 
-"Good morning," DewDrop answered. *Why do I feel such duva je? Is it dave ju or like what.* ***It's deja vu*** *Oh okay thanks PollenStem. WAIT, POLLENSTEM?!?* ***Hai~*** After doing a quick lap around the Comb, he flew up to the top of E3. SilverWing wasn't there today, but another bee was gathering bees to race. 
+"Good morning," DewDrop greeted them. *Why do I feel such duva je? Is it dave ju or like what.* ***It's deja vu*** *Oh okay thanks PollenStem. WAIT, POLLENSTEM?!?* ***Hai~*** After doing a quick lap around the Comb, he flew up to the top of E3. SilverWing wasn't there today, but another bee was gathering bees to race. 
 
 "Hi!" DewDrop introduced himself to the newcomer. She seemed oddly familiar. 
 
-"DewDrop! I think we already met a few days ago, during your application," BloomFeather answered. "Good to see you again." *So that's why she seemed familiar. That's probably where my devu ja came from.* ***ITS DEJA VU DEWDROP.*** *MY BAD OKAY.* 
+"DewDrop! I think we already met a few days ago, during your application," BloomFeather recalled. "Good to see you again." *So that's why she seemed familiar. That's probably where my devu ja came from.* ***ITS DEJA VU DEWDROP.*** *MY BAD OKAY.* 
 
 "What do we get if we win?" one bee asked. 
 
-"Bragging rights," BloomFeather answered. 
+"Bragging rights," BloomFeather called back. 
 
-"Hey new kid, wanna join?" another one answered. "Whoever does three laps first wins." 
+"Hey, new kid, wanna join?" another bee called. "Whoever does three laps first wins." 
 
-"Sure," DewDrop replied, walking over to the starting line. 
+"Sure," DewDrop agreed, walking over to the starting line. 
 
 BloomFeather counted them down, and on "Go!" they all took off. DewDrop stayed in the middle for most of the flight, but pushed ahead around three-quarters of the way in. He was totally on track to be fifth, but then a yellow flash ran in front of him, landing him in sixth place. 
 
@@ -873,7 +875,7 @@ DewDrop was about to fly off to the Hive Center for food, but Minder stopped him
 
 The East Wing was like a smaller Hive Center, without as many bees flying around. A pile of honey was there, and a Hiver was there giving it out. DewDrop landed at the end of the line, and Minder released her control. *That still feels weird,* DewDrop thought at Minder. 
 
-***Get used to it,*** Minder replied. The Hiver handed DewDrop a small helping of honey, and DewDrop flew back to his hex to eat it with AmberHoney and PollenStem. When he reached the hex, AmberHoney was already there, but PollenStem was running late. 
+***Get used to it,*** Minder retorted. The Hiver handed DewDrop a small helping of honey, and DewDrop flew back to his hex to eat it with AmberHoney and PollenStem. When he reached the hex, AmberHoney was already there, but PollenStem was running late. 
 
 ***Hello!*** PollenStem's voice appeared in DewDrop's mind again, similar to what Minder did. 
 
@@ -973,9 +975,9 @@ A Minder with lime and gray stripes stepped forward. "It was me."
 
 "You-wha-can't-" placeholder spluttered. 
 
-"And since the queen isn't here, it's accepted by default until she gets back." AmberHoney answered. 
+"And since the queen isn't here, it's accepted by default until she gets back." AmberHoney declared. 
 
-"And now I'm a Hive-Minder, you take orders from me," PollenStem answered. "Leave." 
+"And now I'm a Hive-Minder, you take orders from me," PollenStem commanded. "Leave." 
 
 Also there will be 3 kinds of Hive-Minder, Hive-Minders of Telepathy who are really good at telepathy and like mentally enforce control over Minders, most of who are strong enough to block a normal Attuned Telepath but not a Hive-Minder of Telepathy. Then Hive-Minders of Teleportation who maintain long distance portals and do interhive diplomacy with wasps and honey bees. The Hive-Minders of Telekinesis do large scale movement like hive reconstruction in the event of a large predator destroying considerale amounts of comb. 
 
