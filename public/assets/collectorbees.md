@@ -25,7 +25,7 @@ Dew opened his eyes. He wriggled his way out of his hex and plopped to the soft,
 
 Pollen landed beside Dew. Amber landed on Pollen.
 
-"Oof!" Pollen answered. "Get off me, you great lump!" 
+"Oof!" Pollen complained. "Get off me, you great lump!" 
 
 "Sorry," Amber rolled off Pollen, "But aren't you excited? We're getting our new names today!" 
 
@@ -589,7 +589,7 @@ DewDrop noticed PollenStem already had two silver strips. She hurried over to hi
 
 "DewDrop, why don't you find our new hexes? I'll stay here with AmberHoney." PollenStem answered. 
 
-DewDrop went to fly back to their hexes. *Wait a second. Why- asterisk giggles big gasp laughes asterisk -did I say second instead of wait a moment? And did I like, literally just think the words asterisk giggles big gasp laughes asterisk? Oh yea uh we just passed applications. Shouldn't we get new hexes? I guess they trust us to figure it out.* Grabbing the small amount of honey in the hex, he asked the nearest bee where he could find WaxNectar. Flying where they pointed him, he soon found WaxNectar with two third class bees. 
+DewDrop went to fly back to their hexes. *Wait a second. We just passed applications. Shouldn't we get new hexes? I guess they trust us to figure it out.* Grabbing the small amount of honey in the hex, he asked the nearest bee where he could find WaxNectar. Flying where they pointed him, he soon found WaxNectar with two third class bees. 
 
 "Hey, DewDrop! I'm just bringing LeafFall and GreenLeaf to their new hexes, then I can help you," WaxNectar replied, helping LeafFall get situated. 
 
