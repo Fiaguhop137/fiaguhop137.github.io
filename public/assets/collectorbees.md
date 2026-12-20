@@ -2,7 +2,9 @@
 
 ![Insert cover Image or smth](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsZkrHk1Vbw_PhgRDbdulktKwDNIDv4XOarowyCPwL8w&s=10) 
 
-## Prologue 
+## Book One: Bumble
+
+### Prologue 
 
 *(after this, chapters wont be named to allow easier adding of in between chapters. breaks are simply marked with Chapter. will name them when done)* 
 
@@ -18,7 +20,7 @@ He'd never known much about the other Hives. *Honey Hive with their endless hone
 
 He sighed and rolled over. Better to think about his pod: Amber and Pollen. His two best friends for life. *Wonder what they're thinking about.* Sleep soon caught up with him as he contemplated what lay in store for him in the morning. 
 
-## Chapter One 
+### Chapter One 
 Dew opened his eyes. He wriggled his way out of his hex and plopped to the soft, waxy floor. *The sooner I get my wings dried, the better.* 
 
 Pollen landed beside Dew. Amber landed on Pollen.
@@ -203,7 +205,7 @@ PollenStem inspected it, then moved the wax around a little, making it blend in 
 
 DewDrop noticed AmberHoney shuffling uncomfortably in her hex, and PollenStem's head and leg glowed faintly with lime light. 
 
-## Chapter Two 
+### Chapter Two 
 DewDrop woke up early in the morning. 
 
 ***Good morning,*** DewDrop thought, ***You and your pod will be working together.*** 
@@ -268,7 +270,7 @@ She finished quickly, then PollenStem stepped up. The Hiver frowned, but she got
 
 "I gave the Hiver all my nectar," AmberHoney answered. "I didn't want her to say it wasn't enough." 
 
-## Chapter Three 
+### Chapter Three 
 Back at their hexes, the three bees carefully spread their leftover nectar over DewDrop's hex. AmberHoney smoothed the top with her forelegs, making sure it would dry evenly. 
 
 "Looks good," DewDrop answered. "Except now my hex is covered in wet sticky stuff." 
@@ -375,7 +377,7 @@ A gardener came over, picked up the good pollen and left. Another grabbed the ba
 
 PollenStem led the way to their hexes, and they snuggled in to sleep. 
 
-## Chapter Four 
+### Chapter Four 
 "Good Morning," DewDrop yawned, rubbing sleep out of his eyes. 
 
 "Mmmph," AmberHoney buzzed and flipped over in her hex. 
@@ -466,7 +468,7 @@ For the next hour, they worked on the wall until it looked good as new. SunDrop 
 
 "That's it for today," SunDrop answered. "We'll be doing similar things for the next four tryouts, so I'll see you again soon." 
 
-## Chapter Five 
+### Chapter Five 
 The next few days were a blur. In the mornings, he'd go to a tryout. He always looked forward to the fighter ones, and was even starting to get the hang of it. There were always lots of bees there, and he'd never fought someone twice besides ThornPetal yet. 
 
 "I still don't get why you like it so much," AmberHoney complained, rubbing her arm. 
@@ -529,7 +531,7 @@ In the blink of an eye, BloomFeather darted at DewDrop, and he barely dodged. "D
 
 "I... yield," BloomFeather seemed surprised DewDrop had pinned her so quickly. *All that training over the last week paid off.* 
 
-## Chapter Six 
+### Chapter Six 
 
 DewDrop stood up, smiling. BloomFeather led DewDrop back to the Hive Center, where PollenStem was waiting, "DewDrop passed." 
 
@@ -577,7 +579,7 @@ DewDrop went to fly back to their hexes. *Wait a second. Why- asterisk giggles b
 
 AmberHoney sighed and put her honey down too, and was about to lie down when PollenStem gasped. DewDrop was there first, where he saw PollenStem's new hex covered in honey. 
 
-## Chapter Seven 
+### Chapter Seven 
 "How did this get here?" DewDrop buzzed, confused. 
 
 "I don't know... but I feel... " PollenStem trailed off. "'drawn' isn't quite the right word. I guess I felt it somehow." 
@@ -644,7 +646,7 @@ DewDrop walked over to the walls, examining them. They looked normal, just wax a
 
 "Or maybe the Queen left it," AmberHoney replied, tapping the rim of the wall with one foreleg. "Think about it. They clearly know how much power you have. Maybe she intended for you to find this." 
 
-## Chapter Eight 
+### Chapter Eight 
 "Good morning," PollenStem replied, waking up DewDrop. 
 
 "Had a good sleep, DewNap?" AmberHoney teased. 
@@ -703,7 +705,7 @@ SilverWing slowly added more movements and complexity to the exercise, until Dew
 
 "Well," PollenStem answered. "First... 
 
-## Chapter Nine 
+### Chapter Nine 
 "I left for the W7 Comb, which I'm sure you heard from Minder. I don't know why, maybe it was like an initiation or something. 
 
 Landing on W7, there was a bee with three gold strips, a Minder. I've never seen one in real life before! She told me her name was AzureWind. She brought me inside. The W7 Comb wasn't really a Comb after all. It was more like the Hive Center, but smaller and hidden inside the Comb. There were piles of honey everywhere, and every single bee there was a Minder. AzureWind brought me over to something that looked like a big, incomplete hex. 
@@ -804,7 +806,7 @@ PollenStem stuck out her tongue at AmberHoney, "ANYWAYS, I then proceeded to sho
 
 DewDrop's eyelids suddenly got way heavier. "Bleh," DewDrop managed to get out before Minder forced him to sleep. 
 
-## Chapter Ten 
+### Chapter Ten 
 "Good morning," DewDrop answered. *Why do I feel such duva je? Is it dave ju or like what.* ***It's deja vu*** *Oh okay thanks PollenStem. WAIT, POLLENSTEM?!?* ***Hai~*** After doing a quick lap around the Comb, he flew up to the top of E3. SilverWing wasn't there today, but another bee was gathering bees to race. 
 
 "Hi!" DewDrop introduced himself to the newcomer. She seemed oddly familiar. 
@@ -893,7 +895,7 @@ No groups. It's too annoying to have to bring them together, they can just be st
 
 ### Names: 
 
-#### Prefix, Root, Suffix 
+Prefix, Root, Suffix 
 
 Root: Given when born, a noun that can be an adjective. 
 
@@ -969,3 +971,11 @@ BraveDewDrop is a Dark Navy bee with thin yellow stripes that is brave but kinda
 SmartAmberHoney is a Orange bee with even black stripes that is Balanced, Smart, Loyal, Slow, Touchy about people getting her name right, Good at finding nectar, Attuned to Telepathy, Left wing is clipped, Misattuned to Teleportation, 
 
 SwiftPollenStem is a Lime bee with thin black stripes that is Balanced, Swift, Timid, Has a lot of Tabilist skill, Attuned to Teleportation, Unable to blend in, Misattuned to Telekinesis, 
+
+uh there will be 3 books: bumble, honey, and hive
+
+bumble is already seen
+
+honey is kinda they ended up at honey hive and will get to meet the queen(s) and also honey bees dont have strips or kick ppl out. and everyone in honey is a trained tabilist
+
+wasp is where they launch their attack on wasp hive with their friend 73
