@@ -21,6 +21,8 @@ He sighed and rolled over. Better to think about his pod: Amber and Pollen. His 
 ## Chapter 1 
 Dew opened his eyes. He wriggled his way out of his hex and plopped to the soft, waxy floor. *The sooner I get my wings dried, the better.* 
 
+Pollen landed beside Dew. Amber landed on Pollen.
+
 "Oof!" Pollen buzzed. "Get off me, you great lump!" 
 
 "Sorry," Amber rolled off Pollen, "But aren't you excited? We're getting our new names today!" 
@@ -545,7 +547,7 @@ DewDrop noticed PollenStem already had 2 silver strips. She hurried over to him,
 
 ***DewDrop, I am sorry for not warning you. We're not supposed to tell you about the applications until you finish one,*** Minder apologized. 
 
-"You guys go ahead. I'll catch up soon," AmberHoney buzzed as the Hiver dug through a pile of strips for more 2nd class ones. She flexed her clipped left wing with a wry smirk. "Turns out you don't need perfect aerodynamics to be helpful. 
+"You guys go ahead. I'll catch up soon," AmberHoney buzzed as the Hiver dug through a pile of strips for more 2nd class ones. She flexed her clipped left wing with a wry smirk. "Turns out you don't need perfect aerodynamics to be helpful." 
 
 "DewDrop, why don't you find our new hexes? I'll stay here with AmberHoney." PollenStem buzzed. 
 
@@ -756,7 +758,7 @@ That last sentence erased itself from DewDrop's mind.
 
 ***You need to learn this if you want to be a good Minder!*** AzureWind Tabiled, exasperated. 
 
-***What if I don't want to be a Minder?*** I shot back. ***I just wanted to be a gardener and feed the Hive!* ** 
+***What if I don't want to be a Minder?*** I shot back. ***I just wanted to be a gardener and feed the Hive!*** 
 
 ***You have to. You think you'd get in any other job now that the Hive knows how strong you are?*** AzureWind Tabiled cryptically. ***The queen would never let you go now.*** 
 
