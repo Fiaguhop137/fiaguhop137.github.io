@@ -786,7 +786,7 @@ So then after thinking really super extra hard about being able to walk through 
 
 “Yup,” AmberHoney buzzed. 
 
-***Watch this,*** PollenStem Tabiled, walking through the north wall and out through the south wall. 
+***Watch this,*** PollenStem Tabiled, picking up a glob of honey and walking through the north wall and out through the south wall. 
 
 “Okay. Sorry for doubting you,” AmberHoney buzzed. 
 
