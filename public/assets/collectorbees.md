@@ -420,8 +420,7 @@ ThornPetal flew toward the S5 Comb.
 
 Dozens of bees stood in rows, grappling with each other. Every now and then, a bee spiraled into the air. DewDrop flew down, and ThornPetal directed him to a bee not much larger than himself with only one silver strip. 
 
-"Watch the shoulders, not the swings! Let the bigger bee commit first!" ThornPetal barked.
-
+"Watch the shoulders, not the swings! Let the bigger bee commit first!" ThornPetal barked at the crowd as DewDrop walked up to his assigned sparring partner.
 
 "Hey," the bee introduced herself. "I'm SilverWing." 
 
@@ -516,59 +515,57 @@ DewDrop flew to the Hive center, buzzing with anticipation. He was already sure 
 
 ***Good luck DewDrop!*** PollenStem whispered. 
 
-Inside the small hollow, the air smelled faintly of warm wax and dust. A tall bee with two silver strips waited in the center, wings tucked neat and still.
+Inside the small hollow, the air smelled faintly of warm wax and dust. A tall bee with two silver strips waited in the center, wings tucked neat and still. 
 
-"Hello, DewDrop. I'm BloomFeather," she said. "This is your test."
+"Hello, DewDrop. I'm BloomFeather," she said. "This is your test." 
 
-She didn't wait for him to answer. One wingbeat later, she was already on him.
+She didn't wait for him to answer. One wingbeat later, she was already on him. 
 
-DewDrop flinched sideways just in time, her foreleg slicing past his antenna with enough breeze to make it twitch. *Oh, great. No warm-up.*
+DewDrop flinched sideways just in time, her foreleg slicing past his antenna with enough breeze to make it twitch. *Oh, great. No warm-up.* 
 
-"Don't feel bad if you fail," BloomFeather called, hovering back a pace and already shifting her weight. "We only take the best Fighters."
+"Don't feel bad if you fail," BloomFeather called, hovering back a pace and already shifting her weight. "We only take the best Fighters." 
 
-"Don't worry. I'll pass," DewDrop shot back, shaking off the adrenaline.
+"Don't worry. I'll pass," DewDrop shot back, shaking off the adrenaline. 
 
-He launched straight at her, and immediately learned why you shouldn't charge someone taller than you in a cramped room. DewDrop caught a handful of her left wing, felt a flicker of victory, and then BloomFeather simply pivoted her shoulders. A sharp snap of her wings wrenched him off balance, and the next thing DewDrop knew, he was skidding sideways across the soft floor straight into the far wall.
+He launched straight at her, and immediately learned why you shouldn't charge someone taller than you in a cramped room. DewDrop caught a handful of her left wing, felt a flicker of victory, and then BloomFeather simply pivoted her shoulders. A sharp snap of her wings wrenched him off balance, and the next thing DewDrop knew, he was skidding sideways across the soft floor straight into the far wall. 
 
-*Okay. Ow.* He pushed himself up, coughing out a bit of wax dust.
+*Okay. Ow.* He pushed himself up, coughing out a bit of wax dust. 
 
-She was already diving again, low and fast. This time DewDrop dropped beneath her swing, hooked a foreleg around her ankle, and yanked hard. BloomFeather yelped in surprise as she pitched forward, only to twist mid-fall, land neatly on top of him, and pin his shoulders down with both legs.
+She was already diving again, low and fast. This time DewDrop dropped beneath her swing, hooked a foreleg around her ankle, and yanked hard. BloomFeather yelped in surprise as she pitched forward, only to twist mid-fall, land neatly on top of him, and pin his shoulders down with both legs. 
 
-*Why is this so hard?* DewDrop strained against her grip, wings buzzing uselessly against the floor. *Minder made it sound like a formality.*
+*Why is this so hard?* DewDrop strained against her grip, wings buzzing uselessly against the floor. *Minder made it sound like a formality.* 
 
-"Do you yield?" BloomFeather asked, breathing evenly.
+"Do you yield?" BloomFeather asked, breathing evenly. 
 
-"Never."
+"Never." 
 
-He tucked his hind legs up, braced against her chest, and kicked straight upward with everything he had. BloomFeather rocked back just enough for him to squirm free, roll sideways, and scramble into the air, heart hammering, left shoulder already throbbing.
+He tucked his hind legs up, braced against her chest, and kicked straight upward with everything he had. BloomFeather rocked back just enough for him to squirm free, roll sideways, and scramble into the air, heart hammering, left shoulder already throbbing. 
 
-BloomFeather didn't look annoyed. She looked amused. She tapped her forelegs together and circled him slowly, forcing him toward the narrower curve of the hollow where he had less room to dodge.
+BloomFeather didn't look annoyed. She looked amused. She tapped her forelegs together and circled him slowly, forcing him toward the narrower curve of the hollow where he had less room to dodge. 
 
-"Most learners hate this part," she said, darting left, making him flinch, then snapping right and clipping his side hard enough to knock him spinning back down. "Fighter's called the hardest application for a reason. To pass, you have to beat a full Fighter after one week of training. Only about a fifth make it on their first try."
+"Most learners hate this part," she said, darting left, making him flinch, then snapping right and clipping his side hard enough to knock him spinning back down. "Fighter's called the hardest application for a reason. To pass, you have to beat a full Fighter after one week of training. Only about a fifth make it on their first try." 
 
-DewDrop bounced off the floor and gasped. *What? That's so deceptive!*
+DewDrop bounced off the floor and gasped. *What? That's so deceptive!* 
 
-Before he could complain out loud, BloomFeather swept in again: same low dive, same angle, already leaning slightly onto her back right leg to keep her wings clear of the wall.
+Before he could complain out loud, BloomFeather swept in again: same low dive, same angle, already leaning slightly onto her back right leg to keep her wings clear of the wall. 
 
-DewDrop stopped rushing. His muscles burned, and he definitely couldn't out-muscle her. *Fine. Think, DewDrop. What did ThornPetal keep yelling about?*
+DewDrop stopped rushing. His muscles burned, and he definitely couldn't out-muscle her. *Fine. Think, DewDrop. What did ThornPetal keep yelling about?* 
 
-Watch the shoulders, not the swings. Let the bigger bee commit first.
+He deliberately left his left side wide open and took one clumsy half-step back toward the wall. BloomFeather took the bait instantly, lunging in to finish the pin. 
 
-He deliberately left his left side wide open and took one clumsy half-step back toward the wall. BloomFeather took the bait instantly, lunging in to finish the pin.
+The second her shoulders dropped, DewDrop ducked under her lead arm, slid straight *toward* her momentum instead of away from it, the exact trick SilverWing had flipped him with four days ago, caught the back of her near wing, and rolled hard to the side. 
 
-The second her shoulders dropped, DewDrop ducked under her lead arm, slid straight *toward* her momentum instead of away from it, the exact trick SilverWing had flipped him with four days ago, caught the back of her near wing, and rolled hard to the side.
+Her own speed did the rest. BloomFeather slammed down onto the waxy floor with a dull *thump*, and before she could twist free, DewDrop snapped both forelegs across her shoulders and pressed his full weight down. 
 
-Her own speed did the rest. BloomFeather slammed down onto the waxy floor with a dull *thump*, and before she could twist free, DewDrop snapped both forelegs across her shoulders and pressed his full weight down.
+He was panting hard enough that his own wings felt crooked. Still, he managed a shaky grin. 
 
-He was panting hard enough that his own wings felt crooked. Still, he managed a shaky grin.
+"Well, I guess I'm in the fifth," DewDrop said. "Do you yield?" 
 
-"Well, I guess I'm in the fifth," DewDrop said. "Do you yield?"
+BloomFeather blinked up at him, eyes wide, chest heaving. She tested his grip once, felt how firmly he'd locked her shoulders away from her wings, and let out a short, surprised laugh. 
 
-BloomFeather blinked up at him, eyes wide, chest heaving. She tested his grip once, felt how firmly he'd locked her shoulders away from her wings, and let out a short, surprised laugh.
+"I... yield," she said. 
 
-"I... yield," she said.
-
-*All that training over the last week paid off.*
+*All that training over the last week paid off.* 
 
 ### Chapter Six 
 
