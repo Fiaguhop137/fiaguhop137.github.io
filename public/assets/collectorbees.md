@@ -531,7 +531,7 @@ In the blink of an eye, BloomFeather darted at DewDrop, and he barely dodged. "D
 
 "Well I guess I'm in the fifth," DewDrop replied, pinning her. "Do you yield?" 
 
-"I... yield," BloomFeather seemed surprised DewDrop had pinned her so quickly. ***All that training over the last week paid off.*** 
+"I... yield," BloomFeather seemed surprised DewDrop had pinned her so quickly. *All that training over the last week paid off.* 
 
 ### Chapter Six 
 
