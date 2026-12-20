@@ -1031,6 +1031,6 @@ DewDrop's adhd
 
 credits
 
-meeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee(for chapters 1-4 and 6-10)
+meeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee(for chapters 1-10)
 
-person who has requested to stay anon(for chapter 5)
+uh britannica for placeholder cover
